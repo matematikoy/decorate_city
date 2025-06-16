@@ -271,7 +271,6 @@ StatusBars.prototype.AddHealthBar = function(cmpOverlayRenderer, yoffset)
 	if (!this.enabled)
 		return 0;
 
-	// ⛔️ Adicione esta verificação aqui:
 	if (this.template.ShowHealth === false)
 		return 0;
 

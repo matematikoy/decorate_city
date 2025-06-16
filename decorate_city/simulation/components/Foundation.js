@@ -45,10 +45,8 @@ Foundation.prototype.InitialiseConstruction = function(template)
 {
 	this.finalTemplateName = template;
 
-	// Substitua este trecho problemático:
 	// this.isDecorative = this.finalTemplateName.startsWith("template_decorate");
 
-	// Pelo novo código:
 	let cmpTemplateManager = Engine.QueryInterface(SYSTEM_ENTITY, IID_TemplateManager);
 	let templateData = cmpTemplateManager.GetTemplate(this.finalTemplateName);
 
@@ -61,7 +59,6 @@ Foundation.prototype.InitialiseConstruction = function(template)
 	this.isDecorative = classString.split(" ").includes("Decorative");
 
 
-	// Continuação do seu código:
 	let cmpCost = Engine.QueryInterface(this.entity, IID_Cost);
 	if (!cmpCost)
 		error("A foundation, from " + template + ", must have a cost component to know the build time");
