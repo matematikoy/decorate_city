@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Caminho A</GenericName>
+    <Icon>pavements/path a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/path a.xml</Actor>
+  </VisualActor>
+</Entity>

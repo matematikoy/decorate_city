@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama Verde A</GenericName>
+    <Icon>pavements/steppe_grass_green_a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/steppe_grass_green_a.xml</Actor>
+  </VisualActor>
+</Entity>

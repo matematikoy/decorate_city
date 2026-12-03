@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Rocha Rough A</GenericName>
+    <Icon>pavements/cliff_rough_a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/cliff_rough_a.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

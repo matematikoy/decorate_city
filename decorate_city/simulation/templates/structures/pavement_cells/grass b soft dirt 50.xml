@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama B Soft Terra 50</GenericName>
+    <Icon>pavements/grass b soft dirt 50.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/grass b soft dirt 50.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<program type="spirv">
+  <vertex file="spirv/canvas_974ccb8936559afeee7d926ae94391a5f7a6459779135d1da406a9ecda6e0f6a.vs.spv">
+    <stream attribute="a_vertex" location="0" name="pos" />
+    <stream attribute="a_normal" location="1" name="normal" />
+    <stream attribute="a_uv0" location="2" name="uv0" />
+    <descriptor_sets>
+      <descriptor_set set="1">
+        <binding binding="0" size="160" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+        </binding>
+      </descriptor_set>
+    </descriptor_sets>
+  </vertex>
+  <fragment file="spirv/canvas_a221b4c09160acdd3996ac85020b5e480e70968300b34050fd66bd38e71cbc21.fs.spv">
+    <push_constant name="shadingColor" offset="0" size="16" />
+    <push_constant name="textureTransform" offset="16" size="8" />
+    <push_constant name="canvasTex" offset="24" size="4" />
+    <push_constant name="blendTex" offset="28" size="4" />
+    <push_constant name="normTex" offset="32" size="4" />
+    <push_constant name="specTex" offset="36" size="4" />
+    <push_constant name="losTex" offset="40" size="4" />
+    <descriptor_sets>
+      <descriptor_set set="0" />
+      <descriptor_set set="1">
+        <binding binding="0" size="160" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+        </binding>
+      </descriptor_set>
+    </descriptor_sets>
+  </fragment>
+</program>

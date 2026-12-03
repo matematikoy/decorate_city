@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Dirttests4</GenericName>
+    <Icon>pavements/DirtTests4.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/DirtTests4.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

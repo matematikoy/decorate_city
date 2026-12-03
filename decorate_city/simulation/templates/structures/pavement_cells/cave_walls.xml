@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Cave Walls</GenericName>
+    <Icon>pavements/cave_walls.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/cave_walls.xml</Actor>
+  </VisualActor>
+</Entity>

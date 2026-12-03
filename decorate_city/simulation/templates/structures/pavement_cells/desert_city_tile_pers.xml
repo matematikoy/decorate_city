@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>City Tile Pers</GenericName>
+    <Icon>pavements/desert_city_tile_pers.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/desert_city_tile_pers.xml</Actor>
+  </VisualActor>
+</Entity>

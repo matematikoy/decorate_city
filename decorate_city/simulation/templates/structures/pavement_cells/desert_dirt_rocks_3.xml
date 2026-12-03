@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra Pedras 3</GenericName>
+    <Icon>pavements/desert_dirt_rocks_3.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/desert_dirt_rocks_3.xml</Actor>
+  </VisualActor>
+</Entity>

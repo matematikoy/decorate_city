@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Dirta Pedras</GenericName>
+    <Icon>pavements/dirta_stones.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/dirta_stones.xml</Actor>
+  </VisualActor>
+</Entity>

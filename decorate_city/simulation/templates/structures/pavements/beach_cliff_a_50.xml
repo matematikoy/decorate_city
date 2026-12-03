@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Praia Rocha A 50</GenericName>
+    <Icon>pavements/beach_cliff_a_50.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/beach_cliff_a_50.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

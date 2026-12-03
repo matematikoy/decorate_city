@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Rocha Rough A</GenericName>
+    <Icon>pavements/cliff_rough_a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/cliff_rough_a.xml</Actor>
+  </VisualActor>
+</Entity>

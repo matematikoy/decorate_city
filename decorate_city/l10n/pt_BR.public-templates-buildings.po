@@ -72,3 +72,31 @@ msgstr "A Estátua de Perseu, o Vencedor da Górgona, emana um terror petrifican
 #: simulation/templates/structures/metal_statue_aphrodite.xml
 msgid "The Statue of Aphrodite, Goddess of Fertility, emanates fertility throughout the land."
 msgstr "A Estátua da Afrodite, Deusa da fertilidade, emana fertilidade por toda a terra."
+
+#: simulation/templates/template_paviment.xml
+msgid "Pavement"
+msgstr "Pavimento"
+
+#: simulation/templates/template_paviment.xml
+msgid "Decorative pavement tile. Click and drag to pave an area. Use the building rotation hotkeys to change direction."
+msgstr "Piso decorativo. Clique e arraste para pavimentar uma área. Use os atalhos de rotação de construções para mudar a direção."
+
+#: gui/session/zz_pavement_drag.js
+#, javascript-format
+msgid "%(count)s pavement tile — %(stone)s stone"
+msgid_plural "%(count)s pavement tiles — %(stone)s stone"
+msgstr[0] "%(count)s peça de pavimento — %(stone)s de pedra"
+msgstr[1] "%(count)s peças de pavimento — %(stone)s de pedra"
+msgstr[2] "%(count)s peças de pavimento — %(stone)s de pedra"
+
+#: gui/session/zz_pavement_drag.js
+msgid "Red tiles cannot be placed here."
+msgstr "As peças vermelhas estão em locais inválidos."
+
+#: gui/session/zz_pavement_drag.js
+msgid "Not enough resources for all tiles."
+msgstr "Faltam recursos para colocar todas as peças."
+
+#: simulation/templates/template_paviment.xml
+msgid "Open the ground painting palette. Choose a texture, brush shape, preset size and edge softness. Villagers only."
+msgstr "Abre a paleta de pintura do chão. Escolha a textura, o formato, o tamanho predefinido e a suavidade das bordas. Somente aldeões e aldeãs."

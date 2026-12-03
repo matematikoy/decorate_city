@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Temp Estrada Broken</GenericName>
+    <Icon>pavements/temp_road_broken.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/temp_road_broken.xml</Actor>
+  </VisualActor>
+</Entity>

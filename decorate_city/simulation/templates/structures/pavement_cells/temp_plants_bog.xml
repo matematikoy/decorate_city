@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Temp Plants Bog</GenericName>
+    <Icon>pavements/temp_plants_bog.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/temp_plants_bog.xml</Actor>
+  </VisualActor>
+</Entity>

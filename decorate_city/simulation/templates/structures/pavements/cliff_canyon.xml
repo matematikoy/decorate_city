@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Rocha Canyon</GenericName>
+    <Icon>pavements/cliff_canyon.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/cliff_canyon.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama Neve</GenericName>
+    <Icon>pavements/polar_grass_snow.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/polar_grass_snow.xml</Actor>
+  </VisualActor>
+</Entity>

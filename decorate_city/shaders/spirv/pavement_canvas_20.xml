@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<program type="spirv">
+  <vertex file="spirv/canvas_bbca11d677e48af16980dafd725c07e3b0595b3182929c3de5bf5525d52bdc1e.vs.spv">
+    <stream attribute="a_vertex" location="0" name="pos" />
+    <stream attribute="a_normal" location="1" name="normal" />
+    <stream attribute="a_uv0" location="2" name="uv0" />
+    <descriptor_sets>
+      <descriptor_set set="0">
+        <binding binding="0" size="272" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+          <member name="cameraForward" offset="160" size="16" />
+          <member name="shadowScale" offset="176" size="16" />
+          <member name="shadowTransform" offset="192" size="64" />
+          <member name="shadowDistance" offset="256" size="4" />
+        </binding>
+      </descriptor_set>
+    </descriptor_sets>
+  </vertex>
+  <fragment file="spirv/canvas_334806777a856b8c3e7464e04751ad7d9564d49c58b561b36d958e22e0dcc639.fs.spv">
+    <push_constant name="shadingColor" offset="0" size="16" />
+    <push_constant name="textureTransform" offset="16" size="8" />
+    <descriptor_sets>
+      <descriptor_set set="0">
+        <binding binding="0" size="272" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+          <member name="cameraForward" offset="160" size="16" />
+          <member name="shadowScale" offset="176" size="16" />
+          <member name="shadowTransform" offset="192" size="64" />
+          <member name="shadowDistance" offset="256" size="4" />
+        </binding>
+      </descriptor_set>
+      <descriptor_set set="1">
+        <binding binding="0" name="canvasTex" type="sampler2D" />
+        <binding binding="4" name="losTex" type="sampler2D" />
+        <binding binding="5" name="shadowTex" type="sampler2D" />
+      </descriptor_set>
+    </descriptor_sets>
+  </fragment>
+</program>

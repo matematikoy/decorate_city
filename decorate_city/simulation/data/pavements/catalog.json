@@ -1,0 +1,6193 @@
+[
+  {
+    "template": "structures/athen/paviment",
+    "name": "Pavimento original",
+    "category": "path",
+    "group": "Decorate City",
+    "icon": "session/portraits/structures/paviment.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/aegean_cliff_01",
+    "name": "Aegean Rocha 01",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_cliff_01",
+    "icon": "session/portraits/pavements/aegean_cliff_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_cliff_02",
+    "name": "Aegean Rocha 02",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_cliff_02",
+    "icon": "session/portraits/pavements/aegean_cliff_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_cliff_seaside_01",
+    "name": "Aegean Rocha Seaside 01",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_cliff_seaside_01",
+    "icon": "session/portraits/pavements/aegean_cliff_seaside_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_cliff_seaside_02",
+    "name": "Aegean Rocha Seaside 02",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_cliff_seaside_02",
+    "icon": "session/portraits/pavements/aegean_cliff_seaside_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_cliff_seaside_03",
+    "name": "Aegean Rocha Seaside 03",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_cliff_seaside_03",
+    "icon": "session/portraits/pavements/aegean_cliff_seaside_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_dirt_01",
+    "name": "Aegean Terra 01",
+    "category": "dirt",
+    "group": "Aegean Anatolian",
+    "source": "aegean_dirt_01",
+    "icon": "session/portraits/pavements/aegean_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_dirt_rocks_01",
+    "name": "Aegean Terra Pedras 01",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_dirt_rocks_01",
+    "icon": "session/portraits/pavements/aegean_dirt_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_farmland_01",
+    "name": "Aegean Cultivo 01",
+    "category": "dirt",
+    "group": "Aegean Anatolian",
+    "source": "aegean_farmland_01",
+    "icon": "session/portraits/pavements/aegean_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_farmland_02",
+    "name": "Aegean Cultivo 02",
+    "category": "dirt",
+    "group": "Aegean Anatolian",
+    "source": "aegean_farmland_02",
+    "icon": "session/portraits/pavements/aegean_farmland_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_forestfloor_01",
+    "name": "Aegean Solo de floresta 01",
+    "category": "dirt",
+    "group": "Aegean Anatolian",
+    "source": "aegean_forestfloor_01",
+    "icon": "session/portraits/pavements/aegean_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_01",
+    "name": "Aegean Grama 01",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_01",
+    "icon": "session/portraits/pavements/aegean_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_02",
+    "name": "Aegean Grama 02",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_02",
+    "icon": "session/portraits/pavements/aegean_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_03",
+    "name": "Aegean Grama 03",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_03",
+    "icon": "session/portraits/pavements/aegean_grass_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_04",
+    "name": "Aegean Grama 04",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_04",
+    "icon": "session/portraits/pavements/aegean_grass_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_dirt_01",
+    "name": "Aegean Grama Terra 01",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_dirt_01",
+    "icon": "session/portraits/pavements/aegean_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_dirt_02",
+    "name": "Aegean Grama Terra 02",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_dirt_02",
+    "icon": "session/portraits/pavements/aegean_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_dirt_03",
+    "name": "Aegean Grama Terra 03",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_dirt_03",
+    "icon": "session/portraits/pavements/aegean_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_grass_dirt_04",
+    "name": "Aegean Grama Terra 04",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_grass_dirt_04",
+    "icon": "session/portraits/pavements/aegean_grass_dirt_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_mountain_01",
+    "name": "Aegean Mountain 01",
+    "category": "other",
+    "group": "Aegean Anatolian",
+    "source": "aegean_mountain_01",
+    "icon": "session/portraits/pavements/aegean_mountain_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_ocean_coral_01",
+    "name": "Aegean Ocean Coral 01",
+    "category": "water",
+    "group": "Aegean Anatolian",
+    "source": "aegean_ocean_coral_01",
+    "icon": "session/portraits/pavements/aegean_ocean_coral_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_paving_01",
+    "name": "Aegean Pavimento 01",
+    "category": "path",
+    "group": "Aegean Anatolian",
+    "source": "aegean_paving_01",
+    "icon": "session/portraits/pavements/aegean_paving_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/aegean_paving_02",
+    "name": "Aegean Pavimento 02",
+    "category": "path",
+    "group": "Aegean Anatolian",
+    "source": "aegean_paving_02",
+    "icon": "session/portraits/pavements/aegean_paving_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/aegean_paving_03",
+    "name": "Aegean Pavimento 03",
+    "category": "path",
+    "group": "Aegean Anatolian",
+    "source": "aegean_paving_03",
+    "icon": "session/portraits/pavements/aegean_paving_03.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_dirt_01",
+    "name": "Aegean Pedras Terra 01",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_dirt_01",
+    "icon": "session/portraits/pavements/aegean_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_dirt_02",
+    "name": "Aegean Pedras Terra 02",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_dirt_02",
+    "icon": "session/portraits/pavements/aegean_rocks_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_grass_01",
+    "name": "Aegean Pedras Grama 01",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_grass_01",
+    "icon": "session/portraits/pavements/aegean_rocks_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_grass_01_dry",
+    "name": "Aegean Pedras Grama 01 Seco",
+    "category": "grass",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_grass_01_dry",
+    "icon": "session/portraits/pavements/aegean_rocks_grass_01_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_plants_01",
+    "name": "Aegean Pedras Plants 01",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_plants_01",
+    "icon": "session/portraits/pavements/aegean_rocks_plants_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_rocks_plants_01_dry",
+    "name": "Aegean Pedras Plants 01 Seco",
+    "category": "rock",
+    "group": "Aegean Anatolian",
+    "source": "aegean_rocks_plants_01_dry",
+    "icon": "session/portraits/pavements/aegean_rocks_plants_01_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_sand_01",
+    "name": "Aegean Areia 01",
+    "category": "sand",
+    "group": "Aegean Anatolian",
+    "source": "aegean_sand_01",
+    "icon": "session/portraits/pavements/aegean_sand_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_sand_01_wet",
+    "name": "Aegean Areia 01 Úmido",
+    "category": "sand",
+    "group": "Aegean Anatolian",
+    "source": "aegean_sand_01_wet",
+    "icon": "session/portraits/pavements/aegean_sand_01_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_sand_02",
+    "name": "Aegean Areia 02",
+    "category": "sand",
+    "group": "Aegean Anatolian",
+    "source": "aegean_sand_02",
+    "icon": "session/portraits/pavements/aegean_sand_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/aegean_sand_02_wet",
+    "name": "Aegean Areia 02 Úmido",
+    "category": "sand",
+    "group": "Aegean Anatolian",
+    "source": "aegean_sand_02_wet",
+    "icon": "session/portraits/pavements/aegean_sand_02_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_dirt_01",
+    "name": "Terra 01",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_dirt_01",
+    "icon": "session/portraits/pavements/african_savanna_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_dirt_cracks_01",
+    "name": "Terra Cracks 01",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_dirt_cracks_01",
+    "icon": "session/portraits/pavements/african_savanna_dirt_cracks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_dirt_plants_01",
+    "name": "Terra Plants 01",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_dirt_plants_01",
+    "icon": "session/portraits/pavements/african_savanna_dirt_plants_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_forestfloor_01",
+    "icon": "session/portraits/pavements/african_savanna_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "African Savanna",
+    "source": "african_savanna_grass_dirt_01",
+    "icon": "session/portraits/pavements/african_savanna_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "African Savanna",
+    "source": "african_savanna_grass_dirt_02",
+    "icon": "session/portraits/pavements/african_savanna_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_grass_dirt_03",
+    "name": "Grama Terra 03",
+    "category": "grass",
+    "group": "African Savanna",
+    "source": "african_savanna_grass_dirt_03",
+    "icon": "session/portraits/pavements/african_savanna_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_mud_01",
+    "name": "Lama 01",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_mud_01",
+    "icon": "session/portraits/pavements/african_savanna_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_mud_02",
+    "name": "Lama 02",
+    "category": "dirt",
+    "group": "African Savanna",
+    "source": "african_savanna_mud_02",
+    "icon": "session/portraits/pavements/african_savanna_mud_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_rock_01",
+    "name": "Pedra 01",
+    "category": "rock",
+    "group": "African Savanna",
+    "source": "african_savanna_rock_01",
+    "icon": "session/portraits/pavements/african_savanna_rock_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_rock_02",
+    "name": "Pedra 02",
+    "category": "rock",
+    "group": "African Savanna",
+    "source": "african_savanna_rock_02",
+    "icon": "session/portraits/pavements/african_savanna_rock_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_rock_03",
+    "name": "Pedra 03",
+    "category": "rock",
+    "group": "African Savanna",
+    "source": "african_savanna_rock_03",
+    "icon": "session/portraits/pavements/african_savanna_rock_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_rocks_01",
+    "name": "Pedras 01",
+    "category": "rock",
+    "group": "African Savanna",
+    "source": "african_savanna_rocks_01",
+    "icon": "session/portraits/pavements/african_savanna_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/african_savanna_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "African Savanna",
+    "source": "african_savanna_rocks_dirt_01",
+    "icon": "session/portraits/pavements/african_savanna_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_cliff",
+    "name": "Rocha",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_cliff",
+    "icon": "session/portraits/pavements/alpine_cliff.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_cliff_a",
+    "name": "Rocha A",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_cliff_a",
+    "icon": "session/portraits/pavements/alpine_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_cliff_b",
+    "name": "Rocha B",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_cliff_b",
+    "icon": "session/portraits/pavements/alpine_cliff_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_cliff_c",
+    "name": "Rocha C",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_cliff_c",
+    "icon": "session/portraits/pavements/alpine_cliff_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_cliff_snow",
+    "name": "Rocha Neve",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_cliff_snow",
+    "icon": "session/portraits/pavements/alpine_cliff_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_dirt",
+    "name": "Terra",
+    "category": "dirt",
+    "group": "Alpine",
+    "source": "alpine_dirt",
+    "icon": "session/portraits/pavements/alpine_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_dirt_grass_50",
+    "name": "Terra Grama 50",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_dirt_grass_50",
+    "icon": "session/portraits/pavements/alpine_dirt_grass_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_dirt_snow",
+    "name": "Terra Neve",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_dirt_snow",
+    "icon": "session/portraits/pavements/alpine_dirt_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_forrestfloor",
+    "name": "Forrestfloor",
+    "category": "dirt",
+    "group": "Alpine",
+    "source": "alpine_forrestfloor",
+    "icon": "session/portraits/pavements/alpine_forrestfloor.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_forrestfloor_snow",
+    "name": "Forrestfloor Neve",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_forrestfloor_snow",
+    "icon": "session/portraits/pavements/alpine_forrestfloor_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass",
+    "name": "Grama",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass",
+    "icon": "session/portraits/pavements/alpine_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_a",
+    "name": "Grama A",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_a",
+    "icon": "session/portraits/pavements/alpine_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_b",
+    "name": "Grama B",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_b",
+    "icon": "session/portraits/pavements/alpine_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_b_wild",
+    "name": "Grama B Wild",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_b_wild",
+    "icon": "session/portraits/pavements/alpine_grass_b_wild.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_c",
+    "name": "Grama C",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_c",
+    "icon": "session/portraits/pavements/alpine_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_d",
+    "name": "Grama D",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_d",
+    "icon": "session/portraits/pavements/alpine_grass_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_d_wild",
+    "name": "Grama D Wild",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_d_wild",
+    "icon": "session/portraits/pavements/alpine_grass_d_wild.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_e",
+    "name": "Grama E",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_e",
+    "icon": "session/portraits/pavements/alpine_grass_e.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_rocky",
+    "name": "Grama Rochoso",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_grass_rocky",
+    "icon": "session/portraits/pavements/alpine_grass_rocky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_snow_50",
+    "name": "Grama Neve 50",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_grass_snow_50",
+    "icon": "session/portraits/pavements/alpine_grass_snow_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_mountainside",
+    "name": "Mountainside",
+    "category": "other",
+    "group": "Alpine",
+    "source": "alpine_mountainside",
+    "icon": "session/portraits/pavements/alpine_mountainside.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_shore_rocks",
+    "name": "Margem Pedras",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_shore_rocks",
+    "icon": "session/portraits/pavements/alpine_shore_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_shore_rocks_grass_50",
+    "name": "Margem Pedras Grama 50",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "alpine_shore_rocks_grass_50",
+    "icon": "session/portraits/pavements/alpine_shore_rocks_grass_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_shore_rocks_icy",
+    "name": "Margem Pedras Icy",
+    "category": "rock",
+    "group": "Alpine",
+    "source": "alpine_shore_rocks_icy",
+    "icon": "session/portraits/pavements/alpine_shore_rocks_icy.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_a",
+    "name": "Neve A",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_snow_a",
+    "icon": "session/portraits/pavements/alpine_snow_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_b",
+    "name": "Neve B",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_snow_b",
+    "icon": "session/portraits/pavements/alpine_snow_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_glacial",
+    "name": "Neve Glacial",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_snow_glacial",
+    "icon": "session/portraits/pavements/alpine_snow_glacial.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_rocky",
+    "name": "Neve Rochoso",
+    "category": "snow",
+    "group": "Alpine",
+    "source": "alpine_snow_rocky",
+    "icon": "session/portraits/pavements/alpine_snow_rocky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_citytile",
+    "name": "New Alpine Citytile",
+    "category": "path",
+    "group": "Alpine",
+    "source": "new_alpine_citytile",
+    "icon": "session/portraits/pavements/new_alpine_citytile.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_a",
+    "name": "New Alpine Grama A",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_a",
+    "icon": "session/portraits/pavements/new_alpine_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_b",
+    "name": "New Alpine Grama B",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_b",
+    "icon": "session/portraits/pavements/new_alpine_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_c",
+    "name": "New Alpine Grama C",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_c",
+    "icon": "session/portraits/pavements/new_alpine_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_d",
+    "name": "New Alpine Grama D",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_d",
+    "icon": "session/portraits/pavements/new_alpine_grass_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_dirt_a",
+    "name": "New Alpine Grama Terra A",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_dirt_a",
+    "icon": "session/portraits/pavements/new_alpine_grass_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_e",
+    "name": "New Alpine Grama E",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_e",
+    "icon": "session/portraits/pavements/new_alpine_grass_e.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_alpine_grass_mossy",
+    "name": "New Alpine Grama Mossy",
+    "category": "grass",
+    "group": "Alpine",
+    "source": "new_alpine_grass_mossy",
+    "icon": "session/portraits/pavements/new_alpine_grass_mossy.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "Alpine Arctic",
+    "source": "alpine_forestfloor_01",
+    "icon": "session/portraits/pavements/alpine_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_forestfloor_02",
+    "name": "Solo de floresta 02",
+    "category": "dirt",
+    "group": "Alpine Arctic",
+    "source": "alpine_forestfloor_02",
+    "icon": "session/portraits/pavements/alpine_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "Alpine Arctic",
+    "source": "alpine_grass_01",
+    "icon": "session/portraits/pavements/alpine_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_ice_01",
+    "name": "Gelo 01",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_ice_01",
+    "icon": "session/portraits/pavements/alpine_ice_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_paving_stones_01",
+    "name": "Pavimento Pedras 01",
+    "category": "path",
+    "group": "Alpine Arctic",
+    "source": "alpine_paving_stones_01",
+    "icon": "session/portraits/pavements/alpine_paving_stones_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/alpine_paving_stones_02",
+    "name": "Pavimento Pedras 02",
+    "category": "path",
+    "group": "Alpine Arctic",
+    "source": "alpine_paving_stones_02",
+    "icon": "session/portraits/pavements/alpine_paving_stones_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/alpine_rock_01",
+    "name": "Pedra 01",
+    "category": "rock",
+    "group": "Alpine Arctic",
+    "source": "alpine_rock_01",
+    "icon": "session/portraits/pavements/alpine_rock_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_rock_01_snow",
+    "name": "Pedra 01 Neve",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_rock_01_snow",
+    "icon": "session/portraits/pavements/alpine_rock_01_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_rock_02",
+    "name": "Pedra 02",
+    "category": "rock",
+    "group": "Alpine Arctic",
+    "source": "alpine_rock_02",
+    "icon": "session/portraits/pavements/alpine_rock_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_rock_02_snow",
+    "name": "Pedra 02 Neve",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_rock_02_snow",
+    "icon": "session/portraits/pavements/alpine_rock_02_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "Alpine Arctic",
+    "source": "alpine_rocks_dirt_01",
+    "icon": "session/portraits/pavements/alpine_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_01",
+    "name": "Neve 01",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_snow_01",
+    "icon": "session/portraits/pavements/alpine_snow_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_02",
+    "name": "Neve 02",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_snow_02",
+    "icon": "session/portraits/pavements/alpine_snow_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/alpine_snow_03",
+    "name": "Neve 03",
+    "category": "snow",
+    "group": "Alpine Arctic",
+    "source": "alpine_snow_03",
+    "icon": "session/portraits/pavements/alpine_snow_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/baltic_dirt_rocks_01",
+    "name": "Baltic Terra Pedras 01",
+    "category": "rock",
+    "group": "Baltic Nordic",
+    "source": "baltic_dirt_rocks_01",
+    "icon": "session/portraits/pavements/baltic_dirt_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/baltic_grass_rocks_01",
+    "name": "Baltic Grama Pedras 01",
+    "category": "grass",
+    "group": "Baltic Nordic",
+    "source": "baltic_grass_rocks_01",
+    "icon": "session/portraits/pavements/baltic_grass_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/baltic_rock_moss_01",
+    "name": "Baltic Pedra Musgo 01",
+    "category": "grass",
+    "group": "Baltic Nordic",
+    "source": "baltic_rock_moss_01",
+    "icon": "session/portraits/pavements/baltic_rock_moss_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_city_tile",
+    "name": "City Tile",
+    "category": "path",
+    "group": "Desert",
+    "source": "desert_city_tile",
+    "icon": "session/portraits/pavements/desert_city_tile.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/desert_city_tile_pers",
+    "name": "City Tile Pers",
+    "category": "path",
+    "group": "Desert",
+    "source": "desert_city_tile_pers",
+    "icon": "session/portraits/pavements/desert_city_tile_pers.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/desert_city_tile_pers_dirt",
+    "name": "City Tile Pers Terra",
+    "category": "path",
+    "group": "Desert",
+    "source": "desert_city_tile_pers_dirt",
+    "icon": "session/portraits/pavements/desert_city_tile_pers_dirt.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/desert_city_tile_plaza",
+    "name": "City Tile Plaza",
+    "category": "path",
+    "group": "Desert",
+    "source": "desert_city_tile_plaza",
+    "icon": "session/portraits/pavements/desert_city_tile_plaza.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_1",
+    "name": "Rocha 1",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_1",
+    "icon": "session/portraits/pavements/desert_cliff_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_2",
+    "name": "Rocha 2",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_2",
+    "icon": "session/portraits/pavements/desert_cliff_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_3",
+    "name": "Rocha 3",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_3",
+    "icon": "session/portraits/pavements/desert_cliff_3.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_3_dirty",
+    "name": "Rocha 3 Dirty",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_3_dirty",
+    "icon": "session/portraits/pavements/desert_cliff_3_dirty.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_4",
+    "name": "Rocha 4",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_4",
+    "icon": "session/portraits/pavements/desert_cliff_4.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_5",
+    "name": "Rocha 5",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_5",
+    "icon": "session/portraits/pavements/desert_cliff_5.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_badlands",
+    "name": "Rocha Badlands",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_badlands",
+    "icon": "session/portraits/pavements/desert_cliff_badlands.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_badlands_2",
+    "name": "Rocha Badlands 2",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_badlands_2",
+    "icon": "session/portraits/pavements/desert_cliff_badlands_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_badlands_3",
+    "name": "Rocha Badlands 3",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_badlands_3",
+    "icon": "session/portraits/pavements/desert_cliff_badlands_3.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_badlands_4",
+    "name": "Rocha Badlands 4",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_badlands_4",
+    "icon": "session/portraits/pavements/desert_cliff_badlands_4.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_badlands_5",
+    "name": "Rocha Badlands 5",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_badlands_5",
+    "icon": "session/portraits/pavements/desert_cliff_badlands_5.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_base",
+    "name": "Rocha Base",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_base",
+    "icon": "session/portraits/pavements/desert_cliff_base.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_egypt_1",
+    "name": "Rocha Egypt 1",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_egypt_1",
+    "icon": "session/portraits/pavements/desert_cliff_egypt_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_egypt_2",
+    "name": "Rocha Egypt 2",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_egypt_2",
+    "icon": "session/portraits/pavements/desert_cliff_egypt_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_persia_1",
+    "name": "Rocha Persia 1",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_persia_1",
+    "icon": "session/portraits/pavements/desert_cliff_persia_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_persia_2",
+    "name": "Rocha Persia 2",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_persia_2",
+    "icon": "session/portraits/pavements/desert_cliff_persia_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_persia_base",
+    "name": "Rocha Persia Base",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_persia_base",
+    "icon": "session/portraits/pavements/desert_cliff_persia_base.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_cliff_persia_crumbling",
+    "name": "Rocha Persia Crumbling",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_cliff_persia_crumbling",
+    "icon": "session/portraits/pavements/desert_cliff_persia_crumbling.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_badlands",
+    "name": "Terra Badlands",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_badlands",
+    "icon": "session/portraits/pavements/desert_dirt_badlands.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_cracks",
+    "name": "Terra Cracks",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_cracks",
+    "icon": "session/portraits/pavements/desert_dirt_cracks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_persia_1",
+    "name": "Terra Persia 1",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_persia_1",
+    "icon": "session/portraits/pavements/desert_dirt_persia_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_persia_2",
+    "name": "Terra Persia 2",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_persia_2",
+    "icon": "session/portraits/pavements/desert_dirt_persia_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_persia_rocks",
+    "name": "Terra Persia Pedras",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_persia_rocks",
+    "icon": "session/portraits/pavements/desert_dirt_persia_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_persia_rocky",
+    "name": "Terra Persia Rochoso",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_persia_rocky",
+    "icon": "session/portraits/pavements/desert_dirt_persia_rocky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rocks_1",
+    "name": "Terra Pedras 1",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_rocks_1",
+    "icon": "session/portraits/pavements/desert_dirt_rocks_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rocks_2",
+    "name": "Terra Pedras 2",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_rocks_2",
+    "icon": "session/portraits/pavements/desert_dirt_rocks_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rocks_3",
+    "name": "Terra Pedras 3",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_rocks_3",
+    "icon": "session/portraits/pavements/desert_dirt_rocks_3.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rocks_3_scrub",
+    "name": "Terra Pedras 3 Scrub",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_dirt_rocks_3_scrub",
+    "icon": "session/portraits/pavements/desert_dirt_rocks_3_scrub.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rough",
+    "name": "Terra Rough",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_rough",
+    "icon": "session/portraits/pavements/desert_dirt_rough.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_dirt_rough_2",
+    "name": "Terra Rough 2",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_dirt_rough_2",
+    "icon": "session/portraits/pavements/desert_dirt_rough_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_farmland",
+    "name": "Cultivo",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_farmland",
+    "icon": "session/portraits/pavements/desert_farmland.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_forestfloor_palms",
+    "name": "Solo de floresta Palms",
+    "category": "dirt",
+    "group": "Desert",
+    "source": "desert_forestfloor_palms",
+    "icon": "session/portraits/pavements/desert_forestfloor_palms.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_grass_a",
+    "name": "Grama A",
+    "category": "grass",
+    "group": "Desert",
+    "source": "desert_grass_a",
+    "icon": "session/portraits/pavements/desert_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_grass_a_sand",
+    "name": "Grama A Areia",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_grass_a_sand",
+    "icon": "session/portraits/pavements/desert_grass_a_sand.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_grass_a_stones",
+    "name": "Grama A Pedras",
+    "category": "grass",
+    "group": "Desert",
+    "source": "desert_grass_a_stones",
+    "icon": "session/portraits/pavements/desert_grass_a_stones.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_lakebed_dry",
+    "name": "Lakebed Seco",
+    "category": "water",
+    "group": "Desert",
+    "source": "desert_lakebed_dry",
+    "icon": "session/portraits/pavements/desert_lakebed_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_lakebed_dry_b",
+    "name": "Lakebed Seco B",
+    "category": "water",
+    "group": "Desert",
+    "source": "desert_lakebed_dry_b",
+    "icon": "session/portraits/pavements/desert_lakebed_dry_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_pebbles_rough",
+    "name": "Pebbles Rough",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_pebbles_rough",
+    "icon": "session/portraits/pavements/desert_pebbles_rough.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_pebbles_rough_wet",
+    "name": "Pebbles Rough Úmido",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_pebbles_rough_wet",
+    "icon": "session/portraits/pavements/desert_pebbles_rough_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_plants_a",
+    "name": "Plants A",
+    "category": "other",
+    "group": "Desert",
+    "source": "desert_plants_a",
+    "icon": "session/portraits/pavements/desert_plants_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_plants_b",
+    "name": "Plants B",
+    "category": "other",
+    "group": "Desert",
+    "source": "desert_plants_b",
+    "icon": "session/portraits/pavements/desert_plants_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_plants_b_persia",
+    "name": "Plants B Persia",
+    "category": "other",
+    "group": "Desert",
+    "source": "desert_plants_b_persia",
+    "icon": "session/portraits/pavements/desert_plants_b_persia.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_rough",
+    "name": "Rough",
+    "category": "other",
+    "group": "Desert",
+    "source": "desert_rough",
+    "icon": "session/portraits/pavements/desert_rough.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_dunes_100",
+    "name": "Areia Dunes 100",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_dunes_100",
+    "icon": "session/portraits/pavements/desert_sand_dunes_100.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_dunes_100_rotate",
+    "name": "Areia Dunes 100 Rotate",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_dunes_100_rotate",
+    "icon": "session/portraits/pavements/desert_sand_dunes_100_rotate.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_dunes_50",
+    "name": "Areia Dunes 50",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_dunes_50",
+    "icon": "session/portraits/pavements/desert_sand_dunes_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_dunes_rocks",
+    "name": "Areia Dunes Pedras",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_dunes_rocks",
+    "icon": "session/portraits/pavements/desert_sand_dunes_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_dunes_stones",
+    "name": "Areia Dunes Pedras",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_dunes_stones",
+    "icon": "session/portraits/pavements/desert_sand_dunes_stones.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_scrub",
+    "name": "Areia Scrub",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_scrub",
+    "icon": "session/portraits/pavements/desert_sand_scrub.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_smooth",
+    "name": "Areia Smooth",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_smooth",
+    "icon": "session/portraits/pavements/desert_sand_smooth.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_smooth_b",
+    "name": "Areia Smooth B",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_smooth_b",
+    "icon": "session/portraits/pavements/desert_sand_smooth_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_stones",
+    "name": "Areia Pedras",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_stones",
+    "icon": "session/portraits/pavements/desert_sand_stones.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_sand_wet",
+    "name": "Areia Úmido",
+    "category": "sand",
+    "group": "Desert",
+    "source": "desert_sand_wet",
+    "icon": "session/portraits/pavements/desert_sand_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_shore_stones",
+    "name": "Margem Pedras",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_shore_stones",
+    "icon": "session/portraits/pavements/desert_shore_stones.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_shore_stones_wet",
+    "name": "Margem Pedras Úmido",
+    "category": "rock",
+    "group": "Desert",
+    "source": "desert_shore_stones_wet",
+    "icon": "session/portraits/pavements/desert_shore_stones_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_01",
+    "icon": "session/portraits/pavements/steppe_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_02",
+    "name": "Grama 02",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_02",
+    "icon": "session/portraits/pavements/steppe_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_03",
+    "name": "Grama 03",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_03",
+    "icon": "session/portraits/pavements/steppe_grass_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_04",
+    "name": "Grama 04",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_04",
+    "icon": "session/portraits/pavements/steppe_grass_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_dirt_01",
+    "icon": "session/portraits/pavements/steppe_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_dirt_02",
+    "icon": "session/portraits/pavements/steppe_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_dirt_03",
+    "name": "Grama Terra 03",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_dirt_03",
+    "icon": "session/portraits/pavements/steppe_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_mud_01",
+    "name": "Grama Lama 01",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_mud_01",
+    "icon": "session/portraits/pavements/steppe_grass_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_rocks_01",
+    "name": "Grama Pedras 01",
+    "category": "grass",
+    "group": "Eurasian Steppe",
+    "source": "steppe_grass_rocks_01",
+    "icon": "session/portraits/pavements/steppe_grass_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "dirt",
+    "group": "Eurasian Steppe",
+    "source": "steppe_rocks_dirt_01",
+    "icon": "session/portraits/pavements/steppe_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_cliff_02",
+    "name": "Rocha 02",
+    "category": "rock",
+    "group": "India",
+    "source": "india_cliff_02",
+    "icon": "session/portraits/pavements/india_cliff_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_cliff_03",
+    "name": "Rocha 03",
+    "category": "rock",
+    "group": "India",
+    "source": "india_cliff_03",
+    "icon": "session/portraits/pavements/india_cliff_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_dirt_01",
+    "name": "Terra 01",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_dirt_01",
+    "icon": "session/portraits/pavements/india_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_dirt_02",
+    "name": "Terra 02",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_dirt_02",
+    "icon": "session/portraits/pavements/india_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_dirt_03",
+    "name": "Terra 03",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_dirt_03",
+    "icon": "session/portraits/pavements/india_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_farmland_01",
+    "name": "Cultivo 01",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_farmland_01",
+    "icon": "session/portraits/pavements/india_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_forestfloor_01",
+    "icon": "session/portraits/pavements/india_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_forestfloor_02",
+    "name": "Solo de floresta 02",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_forestfloor_02",
+    "icon": "session/portraits/pavements/india_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "India",
+    "source": "india_grass_01",
+    "icon": "session/portraits/pavements/india_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_grass_02",
+    "name": "Grama 02",
+    "category": "grass",
+    "group": "India",
+    "source": "india_grass_02",
+    "icon": "session/portraits/pavements/india_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "India",
+    "source": "india_grass_dirt_01",
+    "icon": "session/portraits/pavements/india_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "India",
+    "source": "india_grass_dirt_02",
+    "icon": "session/portraits/pavements/india_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_grass_mud_01",
+    "name": "Grama Lama 01",
+    "category": "grass",
+    "group": "India",
+    "source": "india_grass_mud_01",
+    "icon": "session/portraits/pavements/india_grass_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_mud_01",
+    "name": "Lama 01",
+    "category": "dirt",
+    "group": "India",
+    "source": "india_mud_01",
+    "icon": "session/portraits/pavements/india_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_paving_01",
+    "name": "Pavimento 01",
+    "category": "path",
+    "group": "India",
+    "source": "india_paving_01",
+    "icon": "session/portraits/pavements/india_paving_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/india_paving_02",
+    "name": "Pavimento 02",
+    "category": "path",
+    "group": "India",
+    "source": "india_paving_02",
+    "icon": "session/portraits/pavements/india_paving_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/india_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "India",
+    "source": "india_rocks_dirt_01",
+    "icon": "session/portraits/pavements/india_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/india_sand_01",
+    "name": "Areia 01",
+    "category": "sand",
+    "group": "India",
+    "source": "india_sand_01",
+    "icon": "session/portraits/pavements/india_sand_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/italy_paving_pompeii",
+    "name": "Pavimento Pompeii",
+    "category": "path",
+    "group": "Italy",
+    "source": "italy_paving_pompeii",
+    "icon": "session/portraits/pavements/italy_paving_pompeii.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/italy_paving_rome",
+    "name": "Pavimento Rome",
+    "category": "path",
+    "group": "Italy",
+    "source": "italy_paving_rome",
+    "icon": "session/portraits/pavements/italy_paving_rome.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/medit_city_pavement",
+    "name": "Medit City Pavement",
+    "category": "path",
+    "group": "Mediterranean",
+    "source": "medit_city_pavement",
+    "icon": "session/portraits/pavements/medit_city_pavement.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/medit_city_tile",
+    "name": "Medit City Tile",
+    "category": "path",
+    "group": "Mediterranean",
+    "source": "medit_city_tile",
+    "icon": "session/portraits/pavements/medit_city_tile.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_aegean",
+    "name": "Medit Rocha Aegean",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_cliff_aegean",
+    "icon": "session/portraits/pavements/medit_cliff_aegean.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_aegean_shrubs",
+    "name": "Medit Rocha Aegean Shrubs",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_cliff_aegean_shrubs",
+    "icon": "session/portraits/pavements/medit_cliff_aegean_shrubs.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_grass",
+    "name": "Medit Rocha Grama",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_cliff_grass",
+    "icon": "session/portraits/pavements/medit_cliff_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_greek",
+    "name": "Medit Rocha Greek",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_cliff_greek",
+    "icon": "session/portraits/pavements/medit_cliff_greek.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_greek_2",
+    "name": "Medit Rocha Greek 2",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_cliff_greek_2",
+    "icon": "session/portraits/pavements/medit_cliff_greek_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_italia",
+    "name": "Medit Rocha Italia",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_cliff_italia",
+    "icon": "session/portraits/pavements/medit_cliff_italia.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_italia_grass",
+    "name": "Medit Rocha Italia Grama",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_cliff_italia_grass",
+    "icon": "session/portraits/pavements/medit_cliff_italia_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt",
+    "name": "Medit Terra",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_dirt",
+    "icon": "session/portraits/pavements/medit_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_b",
+    "name": "Medit Terra B",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_dirt_b",
+    "icon": "session/portraits/pavements/medit_dirt_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_c",
+    "name": "Medit Terra C",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_dirt_c",
+    "icon": "session/portraits/pavements/medit_dirt_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_d",
+    "name": "Medit Terra D",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_dirt_d",
+    "icon": "session/portraits/pavements/medit_dirt_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_e",
+    "name": "Medit Terra E",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_dirt_e",
+    "icon": "session/portraits/pavements/medit_dirt_e.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_farmland",
+    "name": "Medit Cultivo",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_farmland",
+    "icon": "session/portraits/pavements/medit_farmland.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_forestfloor_a",
+    "name": "Medit Solo de floresta A",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_forestfloor_a",
+    "icon": "session/portraits/pavements/medit_forestfloor_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_field",
+    "name": "Medit Grama Campo",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_field",
+    "icon": "session/portraits/pavements/medit_grass_field.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_field_a",
+    "name": "Medit Grama Campo A",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_field_a",
+    "icon": "session/portraits/pavements/medit_grass_field_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_field_b",
+    "name": "Medit Grama Campo B",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_field_b",
+    "icon": "session/portraits/pavements/medit_grass_field_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_field_brown",
+    "name": "Medit Grama Campo Marrom",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_field_brown",
+    "icon": "session/portraits/pavements/medit_grass_field_brown.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_field_dry",
+    "name": "Medit Grama Campo Seco",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_field_dry",
+    "icon": "session/portraits/pavements/medit_grass_field_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_flowers",
+    "name": "Medit Grama Flowers",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_flowers",
+    "icon": "session/portraits/pavements/medit_grass_flowers.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_shrubs",
+    "name": "Medit Grama Shrubs",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_shrubs",
+    "icon": "session/portraits/pavements/medit_grass_shrubs.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_wild",
+    "name": "Medit Grama Wild",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_wild",
+    "icon": "session/portraits/pavements/medit_grass_wild.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_grass_wild_2",
+    "name": "Medit Grama Wild 2",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_grass_wild_2",
+    "icon": "session/portraits/pavements/medit_grass_wild_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_plants_dirt",
+    "name": "Medit Plants Terra",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_plants_dirt",
+    "icon": "session/portraits/pavements/medit_plants_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_riparian_mud",
+    "name": "Medit Riparian Lama",
+    "category": "dirt",
+    "group": "Mediterranean",
+    "source": "medit_riparian_mud",
+    "icon": "session/portraits/pavements/medit_riparian_mud.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_road_broken",
+    "name": "Medit Estrada Broken",
+    "category": "path",
+    "group": "Mediterranean",
+    "source": "medit_road_broken",
+    "icon": "session/portraits/pavements/medit_road_broken.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/medit_rocks",
+    "name": "Medit Pedras",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_rocks",
+    "icon": "session/portraits/pavements/medit_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_rocks_grass",
+    "name": "Medit Pedras Grama",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_rocks_grass",
+    "icon": "session/portraits/pavements/medit_rocks_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_rocks_grass_shrubs",
+    "name": "Medit Pedras Grama Shrubs",
+    "category": "grass",
+    "group": "Mediterranean",
+    "source": "medit_rocks_grass_shrubs",
+    "icon": "session/portraits/pavements/medit_rocks_grass_shrubs.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_rocks_shrubs",
+    "name": "Medit Pedras Shrubs",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_rocks_shrubs",
+    "icon": "session/portraits/pavements/medit_rocks_shrubs.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_rocks_wet",
+    "name": "Medit Pedras Úmido",
+    "category": "rock",
+    "group": "Mediterranean",
+    "source": "medit_rocks_wet",
+    "icon": "session/portraits/pavements/medit_rocks_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sand",
+    "name": "Medit Areia",
+    "category": "sand",
+    "group": "Mediterranean",
+    "source": "medit_sand",
+    "icon": "session/portraits/pavements/medit_sand.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sand_messy",
+    "name": "Medit Areia Messy",
+    "category": "sand",
+    "group": "Mediterranean",
+    "source": "medit_sand_messy",
+    "icon": "session/portraits/pavements/medit_sand_messy.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sand_wet",
+    "name": "Medit Areia Úmido",
+    "category": "sand",
+    "group": "Mediterranean",
+    "source": "medit_sand_wet",
+    "icon": "session/portraits/pavements/medit_sand_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sea_coral_deep",
+    "name": "Medit Sea Coral Deep",
+    "category": "water",
+    "group": "Mediterranean",
+    "source": "medit_sea_coral_deep",
+    "icon": "session/portraits/pavements/medit_sea_coral_deep.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sea_coral_plants",
+    "name": "Medit Sea Coral Plants",
+    "category": "water",
+    "group": "Mediterranean",
+    "source": "medit_sea_coral_plants",
+    "icon": "session/portraits/pavements/medit_sea_coral_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_sea_depths",
+    "name": "Medit Sea Depths",
+    "category": "water",
+    "group": "Mediterranean",
+    "source": "medit_sea_depths",
+    "icon": "session/portraits/pavements/medit_sea_depths.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_shrubs",
+    "name": "Medit Shrubs",
+    "category": "other",
+    "group": "Mediterranean",
+    "source": "medit_shrubs",
+    "icon": "session/portraits/pavements/medit_shrubs.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_shrubs_dry",
+    "name": "Medit Shrubs Seco",
+    "category": "other",
+    "group": "Mediterranean",
+    "source": "medit_shrubs_dry",
+    "icon": "session/portraits/pavements/medit_shrubs_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_shrubs_golden",
+    "name": "Medit Shrubs Golden",
+    "category": "other",
+    "group": "Mediterranean",
+    "source": "medit_shrubs_golden",
+    "icon": "session/portraits/pavements/medit_shrubs_golden.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_dirt_01",
+    "name": "Terra 01",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_dirt_01",
+    "icon": "session/portraits/pavements/nubia_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_dirt_02",
+    "name": "Terra 02",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_dirt_02",
+    "icon": "session/portraits/pavements/nubia_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_dirt_03",
+    "name": "Terra 03",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_dirt_03",
+    "icon": "session/portraits/pavements/nubia_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_dirt_04",
+    "name": "Terra 04",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_dirt_04",
+    "icon": "session/portraits/pavements/nubia_dirt_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_dirt_cracks_01",
+    "name": "Terra Cracks 01",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_dirt_cracks_01",
+    "icon": "session/portraits/pavements/nubia_dirt_cracks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_farmland_01",
+    "name": "Cultivo 01",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_farmland_01",
+    "icon": "session/portraits/pavements/nubia_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_farmland_02",
+    "name": "Cultivo 02",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_farmland_02",
+    "icon": "session/portraits/pavements/nubia_farmland_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "Nubia",
+    "source": "nubia_forestfloor_01",
+    "icon": "session/portraits/pavements/nubia_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_paving_stones_01",
+    "name": "Pavimento Pedras 01",
+    "category": "path",
+    "group": "Nubia",
+    "source": "nubia_paving_stones_01",
+    "icon": "session/portraits/pavements/nubia_paving_stones_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/nubia_paving_stones_01_sand_01",
+    "name": "Pavimento Pedras 01 Areia 01",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_paving_stones_01_sand_01",
+    "icon": "session/portraits/pavements/nubia_paving_stones_01_sand_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/nubia_paving_stones_02",
+    "name": "Pavimento Pedras 02",
+    "category": "path",
+    "group": "Nubia",
+    "source": "nubia_paving_stones_02",
+    "icon": "session/portraits/pavements/nubia_paving_stones_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/nubia_rock_01",
+    "name": "Pedra 01",
+    "category": "rock",
+    "group": "Nubia",
+    "source": "nubia_rock_01",
+    "icon": "session/portraits/pavements/nubia_rock_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_rock_02",
+    "name": "Pedra 02",
+    "category": "rock",
+    "group": "Nubia",
+    "source": "nubia_rock_02",
+    "icon": "session/portraits/pavements/nubia_rock_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "Nubia",
+    "source": "nubia_rocks_dirt_01",
+    "icon": "session/portraits/pavements/nubia_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_rocks_dirt_02",
+    "name": "Pedras Terra 02",
+    "category": "rock",
+    "group": "Nubia",
+    "source": "nubia_rocks_dirt_02",
+    "icon": "session/portraits/pavements/nubia_rocks_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_rocks_dirt_03",
+    "name": "Pedras Terra 03",
+    "category": "rock",
+    "group": "Nubia",
+    "source": "nubia_rocks_dirt_03",
+    "icon": "session/portraits/pavements/nubia_rocks_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_01",
+    "name": "Areia 01",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_01",
+    "icon": "session/portraits/pavements/nubia_sand_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_01_dunes",
+    "name": "Areia 01 Dunes",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_01_dunes",
+    "icon": "session/portraits/pavements/nubia_sand_01_dunes.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_01_wet",
+    "name": "Areia 01 Úmido",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_01_wet",
+    "icon": "session/portraits/pavements/nubia_sand_01_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_02",
+    "name": "Areia 02",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_02",
+    "icon": "session/portraits/pavements/nubia_sand_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_02_wet",
+    "name": "Areia 02 Úmido",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_02_wet",
+    "icon": "session/portraits/pavements/nubia_sand_02_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_03",
+    "name": "Areia 03",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_03",
+    "icon": "session/portraits/pavements/nubia_sand_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_dunes_01",
+    "name": "Areia Dunes 01",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_dunes_01",
+    "icon": "session/portraits/pavements/nubia_sand_dunes_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_dunes_01_rotated",
+    "name": "Areia Dunes 01 Rotated",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_dunes_01_rotated",
+    "icon": "session/portraits/pavements/nubia_sand_dunes_01_rotated.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_ripples",
+    "name": "Areia Ripples",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_ripples",
+    "icon": "session/portraits/pavements/nubia_sand_ripples.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/nubia_sand_ripples_rotated",
+    "name": "Areia Ripples Rotated",
+    "category": "sand",
+    "group": "Nubia",
+    "source": "nubia_sand_ripples_rotated",
+    "icon": "session/portraits/pavements/nubia_sand_ripples_rotated.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_dirt_plants_01",
+    "name": "Terra Plants 01",
+    "category": "dirt",
+    "group": "Persia",
+    "source": "persia_dirt_plants_01",
+    "icon": "session/portraits/pavements/persia_dirt_plants_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_farmland_01",
+    "name": "Cultivo 01",
+    "category": "dirt",
+    "group": "Persia",
+    "source": "persia_farmland_01",
+    "icon": "session/portraits/pavements/persia_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "Persia",
+    "source": "persia_forestfloor_01",
+    "icon": "session/portraits/pavements/persia_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_forestfloor_02",
+    "name": "Solo de floresta 02",
+    "category": "dirt",
+    "group": "Persia",
+    "source": "persia_forestfloor_02",
+    "icon": "session/portraits/pavements/persia_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "Persia",
+    "source": "persia_grass_01",
+    "icon": "session/portraits/pavements/persia_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_grass_02",
+    "name": "Grama 02",
+    "category": "grass",
+    "group": "Persia",
+    "source": "persia_grass_02",
+    "icon": "session/portraits/pavements/persia_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "Persia",
+    "source": "persia_grass_dirt_01",
+    "icon": "session/portraits/pavements/persia_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "Persia",
+    "source": "persia_grass_dirt_02",
+    "icon": "session/portraits/pavements/persia_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_grass_dirt_03",
+    "name": "Grama Terra 03",
+    "category": "grass",
+    "group": "Persia",
+    "source": "persia_grass_dirt_03",
+    "icon": "session/portraits/pavements/persia_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_mountain_01",
+    "name": "Mountain 01",
+    "category": "other",
+    "group": "Persia",
+    "source": "persia_mountain_01",
+    "icon": "session/portraits/pavements/persia_mountain_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_mountain_01_snow",
+    "name": "Mountain 01 Neve",
+    "category": "snow",
+    "group": "Persia",
+    "source": "persia_mountain_01_snow",
+    "icon": "session/portraits/pavements/persia_mountain_01_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_paving_01",
+    "name": "Pavimento 01",
+    "category": "path",
+    "group": "Persia",
+    "source": "persia_paving_01",
+    "icon": "session/portraits/pavements/persia_paving_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/persia_paving_02",
+    "name": "Pavimento 02",
+    "category": "path",
+    "group": "Persia",
+    "source": "persia_paving_02",
+    "icon": "session/portraits/pavements/persia_paving_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/persia_rocks_01",
+    "name": "Pedras 01",
+    "category": "rock",
+    "group": "Persia",
+    "source": "persia_rocks_01",
+    "icon": "session/portraits/pavements/persia_rocks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_rocks_02",
+    "name": "Pedras 02",
+    "category": "rock",
+    "group": "Persia",
+    "source": "persia_rocks_02",
+    "icon": "session/portraits/pavements/persia_rocks_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/persia_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "Persia",
+    "source": "persia_rocks_dirt_01",
+    "icon": "session/portraits/pavements/persia_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ice_01",
+    "name": "Gelo 01",
+    "category": "snow",
+    "group": "Polar",
+    "source": "ice_01",
+    "icon": "session/portraits/pavements/ice_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ice_dirt",
+    "name": "Gelo Terra",
+    "category": "snow",
+    "group": "Polar",
+    "source": "ice_dirt",
+    "icon": "session/portraits/pavements/ice_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_cliff_a",
+    "name": "Rocha A",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_cliff_a",
+    "icon": "session/portraits/pavements/polar_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_cliff_b",
+    "name": "Rocha B",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_cliff_b",
+    "icon": "session/portraits/pavements/polar_cliff_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_cliff_snow",
+    "name": "Rocha Neve",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_cliff_snow",
+    "icon": "session/portraits/pavements/polar_cliff_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_grass_snow",
+    "name": "Grama Neve",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_grass_snow",
+    "icon": "session/portraits/pavements/polar_grass_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_ice",
+    "name": "Gelo",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_ice",
+    "icon": "session/portraits/pavements/polar_ice.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_ice_b",
+    "name": "Gelo B",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_ice_b",
+    "icon": "session/portraits/pavements/polar_ice_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_ice_c",
+    "name": "Gelo C",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_ice_c",
+    "icon": "session/portraits/pavements/polar_ice_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_ice_cracked",
+    "name": "Gelo Rachado",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_ice_cracked",
+    "icon": "session/portraits/pavements/polar_ice_cracked.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_ice_snow",
+    "name": "Gelo Neve",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_ice_snow",
+    "icon": "session/portraits/pavements/polar_ice_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_snow_a",
+    "name": "Neve A",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_snow_a",
+    "icon": "session/portraits/pavements/polar_snow_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_snow_b",
+    "name": "Neve B",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_snow_b",
+    "icon": "session/portraits/pavements/polar_snow_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_snow_glacial",
+    "name": "Neve Glacial",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_snow_glacial",
+    "icon": "session/portraits/pavements/polar_snow_glacial.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_snow_rocks",
+    "name": "Neve Pedras",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_snow_rocks",
+    "icon": "session/portraits/pavements/polar_snow_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_tundra",
+    "name": "Tundra",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_tundra",
+    "icon": "session/portraits/pavements/polar_tundra.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/polar_tundra_snow",
+    "name": "Tundra Neve",
+    "category": "snow",
+    "group": "Polar",
+    "source": "polar_tundra_snow",
+    "icon": "session/portraits/pavements/polar_tundra_snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_dirt_01",
+    "name": "Terra 01",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_dirt_01",
+    "icon": "session/portraits/pavements/sahara_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_dirt_02",
+    "name": "Terra 02",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_dirt_02",
+    "icon": "session/portraits/pavements/sahara_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_dirt_cracks_01",
+    "name": "Terra Cracks 01",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_dirt_cracks_01",
+    "icon": "session/portraits/pavements/sahara_dirt_cracks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_dirt_cracks_02",
+    "name": "Terra Cracks 02",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_dirt_cracks_02",
+    "icon": "session/portraits/pavements/sahara_dirt_cracks_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_farmland_01",
+    "name": "Cultivo 01",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_farmland_01",
+    "icon": "session/portraits/pavements/sahara_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_farmland_02",
+    "name": "Cultivo 02",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_farmland_02",
+    "icon": "session/portraits/pavements/sahara_farmland_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_flora_01",
+    "name": "Flora 01",
+    "category": "other",
+    "group": "Sahara",
+    "source": "sahara_flora_01",
+    "icon": "session/portraits/pavements/sahara_flora_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_flora_02",
+    "name": "Flora 02",
+    "category": "other",
+    "group": "Sahara",
+    "source": "sahara_flora_02",
+    "icon": "session/portraits/pavements/sahara_flora_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_flora_03",
+    "name": "Flora 03",
+    "category": "other",
+    "group": "Sahara",
+    "source": "sahara_flora_03",
+    "icon": "session/portraits/pavements/sahara_flora_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_forestfloor_01",
+    "icon": "session/portraits/pavements/sahara_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_forestfloor_02",
+    "name": "Solo de floresta 02",
+    "category": "dirt",
+    "group": "Sahara",
+    "source": "sahara_forestfloor_02",
+    "icon": "session/portraits/pavements/sahara_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "Sahara",
+    "source": "sahara_grass_dirt_01",
+    "icon": "session/portraits/pavements/sahara_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "Sahara",
+    "source": "sahara_grass_dirt_02",
+    "icon": "session/portraits/pavements/sahara_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_grass_dirt_03",
+    "name": "Grama Terra 03",
+    "category": "grass",
+    "group": "Sahara",
+    "source": "sahara_grass_dirt_03",
+    "icon": "session/portraits/pavements/sahara_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_00",
+    "name": "Pavimento Pedras 00",
+    "category": "path",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_00",
+    "icon": "session/portraits/pavements/sahara_paving_stones_00.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_00_small",
+    "name": "Pavimento Pedras 00 Small",
+    "category": "path",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_00_small",
+    "icon": "session/portraits/pavements/sahara_paving_stones_00_small.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_01",
+    "name": "Pavimento Pedras 01",
+    "category": "path",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_01",
+    "icon": "session/portraits/pavements/sahara_paving_stones_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_01_sand_01",
+    "name": "Pavimento Pedras 01 Areia 01",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_01_sand_01",
+    "icon": "session/portraits/pavements/sahara_paving_stones_01_sand_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_01_sand_01_small",
+    "name": "Pavimento Pedras 01 Areia 01 Small",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_01_sand_01_small",
+    "icon": "session/portraits/pavements/sahara_paving_stones_01_sand_01_small.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_01_small",
+    "name": "Pavimento Pedras 01 Small",
+    "category": "path",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_01_small",
+    "icon": "session/portraits/pavements/sahara_paving_stones_01_small.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_paving_stones_02",
+    "name": "Pavimento Pedras 02",
+    "category": "path",
+    "group": "Sahara",
+    "source": "sahara_paving_stones_02",
+    "icon": "session/portraits/pavements/sahara_paving_stones_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sahara_rock_01",
+    "name": "Pedra 01",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rock_01",
+    "icon": "session/portraits/pavements/sahara_rock_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_rock_02",
+    "name": "Pedra 02",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rock_02",
+    "icon": "session/portraits/pavements/sahara_rock_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_rock_03",
+    "name": "Pedra 03",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rock_03",
+    "icon": "session/portraits/pavements/sahara_rock_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rocks_dirt_01",
+    "icon": "session/portraits/pavements/sahara_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_rocks_dirt_02",
+    "name": "Pedras Terra 02",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rocks_dirt_02",
+    "icon": "session/portraits/pavements/sahara_rocks_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_rocks_plants_01",
+    "name": "Pedras Plants 01",
+    "category": "rock",
+    "group": "Sahara",
+    "source": "sahara_rocks_plants_01",
+    "icon": "session/portraits/pavements/sahara_rocks_plants_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_01",
+    "name": "Areia 01",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_01",
+    "icon": "session/portraits/pavements/sahara_sand_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_01_dunes",
+    "name": "Areia 01 Dunes",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_01_dunes",
+    "icon": "session/portraits/pavements/sahara_sand_01_dunes.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_01_wet",
+    "name": "Areia 01 Úmido",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_01_wet",
+    "icon": "session/portraits/pavements/sahara_sand_01_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_02",
+    "name": "Areia 02",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_02",
+    "icon": "session/portraits/pavements/sahara_sand_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_03",
+    "name": "Areia 03",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_03",
+    "icon": "session/portraits/pavements/sahara_sand_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_04",
+    "name": "Areia 04",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_04",
+    "icon": "session/portraits/pavements/sahara_sand_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_04_wet",
+    "name": "Areia 04 Úmido",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_04_wet",
+    "icon": "session/portraits/pavements/sahara_sand_04_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sahara_sand_05",
+    "name": "Areia 05",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sahara_sand_05",
+    "icon": "session/portraits/pavements/sahara_sand_05.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sandstone_cracks_01",
+    "name": "Sandstone Cracks 01",
+    "category": "sand",
+    "group": "Sahara",
+    "source": "sandstone_cracks_01",
+    "icon": "session/portraits/pavements/sandstone_cracks_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_cliff_a",
+    "name": "Rocha A",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_cliff_a",
+    "icon": "session/portraits/pavements/savanna_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_cliff_a_red",
+    "name": "Rocha A Vermelho",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_cliff_a_red",
+    "icon": "session/portraits/pavements/savanna_cliff_a_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_cliff_b",
+    "name": "Rocha B",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_cliff_b",
+    "icon": "session/portraits/pavements/savanna_cliff_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_cliff_b_red",
+    "name": "Rocha B Vermelho",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_cliff_b_red",
+    "icon": "session/portraits/pavements/savanna_cliff_b_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_a",
+    "name": "Terra A",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_a",
+    "icon": "session/portraits/pavements/savanna_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_a_red",
+    "name": "Terra A Vermelho",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_a_red",
+    "icon": "session/portraits/pavements/savanna_dirt_a_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_b",
+    "name": "Terra B",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_b",
+    "icon": "session/portraits/pavements/savanna_dirt_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_b_red",
+    "name": "Terra B Vermelho",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_b_red",
+    "icon": "session/portraits/pavements/savanna_dirt_b_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_plants_a",
+    "name": "Terra Plants A",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_plants_a",
+    "icon": "session/portraits/pavements/savanna_dirt_plants_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_plants_cracked",
+    "name": "Terra Plants Rachado",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_dirt_plants_cracked",
+    "icon": "session/portraits/pavements/savanna_dirt_plants_cracked.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_a",
+    "name": "Terra Pedras A",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_a",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_a_red",
+    "name": "Terra Pedras A Vermelho",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_a_red",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_a_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_b",
+    "name": "Terra Pedras B",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_b",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_b_red",
+    "name": "Terra Pedras B Vermelho",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_b_red",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_b_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_c",
+    "name": "Terra Pedras C",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_c",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_dirt_rocks_c_red",
+    "name": "Terra Pedras C Vermelho",
+    "category": "rock",
+    "group": "Savanna",
+    "source": "savanna_dirt_rocks_c_red",
+    "icon": "session/portraits/pavements/savanna_dirt_rocks_c_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_farmland_red",
+    "name": "Cultivo Vermelho",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_farmland_red",
+    "icon": "session/portraits/pavements/savanna_farmland_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_forestfloor_a",
+    "name": "Solo de floresta A",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_forestfloor_a",
+    "icon": "session/portraits/pavements/savanna_forestfloor_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_forestfloor_b",
+    "name": "Solo de floresta B",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_forestfloor_b",
+    "icon": "session/portraits/pavements/savanna_forestfloor_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_forestfloor_b_red",
+    "name": "Solo de floresta B Vermelho",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_forestfloor_b_red",
+    "icon": "session/portraits/pavements/savanna_forestfloor_b_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_01",
+    "icon": "session/portraits/pavements/savanna_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_03",
+    "name": "Grama 03",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_03",
+    "icon": "session/portraits/pavements/savanna_grass_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_a",
+    "name": "Grama A",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_a",
+    "icon": "session/portraits/pavements/savanna_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_a_wetseason",
+    "name": "Grama A Wetseason",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_a_wetseason",
+    "icon": "session/portraits/pavements/savanna_grass_a_wetseason.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_b",
+    "name": "Grama B",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_b",
+    "icon": "session/portraits/pavements/savanna_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_grass_b_wetseason",
+    "name": "Grama B Wetseason",
+    "category": "grass",
+    "group": "Savanna",
+    "source": "savanna_grass_b_wetseason",
+    "icon": "session/portraits/pavements/savanna_grass_b_wetseason.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_mud_a",
+    "name": "Lama A",
+    "category": "dirt",
+    "group": "Savanna",
+    "source": "savanna_mud_a",
+    "icon": "session/portraits/pavements/savanna_mud_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_riparian_bank",
+    "name": "Riparian Bank",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_riparian_bank",
+    "icon": "session/portraits/pavements/savanna_riparian_bank.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_riparian_bank_red",
+    "name": "Riparian Bank Vermelho",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_riparian_bank_red",
+    "icon": "session/portraits/pavements/savanna_riparian_bank_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_riparian_dry",
+    "name": "Riparian Seco",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_riparian_dry",
+    "icon": "session/portraits/pavements/savanna_riparian_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_riparian_wet",
+    "name": "Riparian Úmido",
+    "category": "water",
+    "group": "Savanna",
+    "source": "savanna_riparian_wet",
+    "icon": "session/portraits/pavements/savanna_riparian_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_riparian_wet_red",
+    "name": "Riparian Úmido Vermelho",
+    "category": "water",
+    "group": "Savanna",
+    "source": "savanna_riparian_wet_red",
+    "icon": "session/portraits/pavements/savanna_riparian_wet_red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_sand_dunes_100",
+    "name": "Areia Dunes 100",
+    "category": "sand",
+    "group": "Savanna",
+    "source": "savanna_sand_dunes_100",
+    "icon": "session/portraits/pavements/savanna_sand_dunes_100.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_shrubs_a",
+    "name": "Shrubs A",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_shrubs_a",
+    "icon": "session/portraits/pavements/savanna_shrubs_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_shrubs_a_wetseason",
+    "name": "Shrubs A Wetseason",
+    "category": "water",
+    "group": "Savanna",
+    "source": "savanna_shrubs_a_wetseason",
+    "icon": "session/portraits/pavements/savanna_shrubs_a_wetseason.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_shrubs_b",
+    "name": "Shrubs B",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_shrubs_b",
+    "icon": "session/portraits/pavements/savanna_shrubs_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/savanna_tile_a",
+    "name": "Tile A",
+    "category": "path",
+    "group": "Savanna",
+    "source": "savanna_tile_a",
+    "icon": "session/portraits/pavements/savanna_tile_a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/savanna_tile_a_dirt_red",
+    "name": "Tile A Terra Vermelho",
+    "category": "path",
+    "group": "Savanna",
+    "source": "savanna_tile_a_dirt_red",
+    "icon": "session/portraits/pavements/savanna_tile_a_dirt_red.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/savanna_tile_a_red",
+    "name": "Tile A Vermelho",
+    "category": "path",
+    "group": "Savanna",
+    "source": "savanna_tile_a_red",
+    "icon": "session/portraits/pavements/savanna_tile_a_red.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/savanna_wash_a",
+    "name": "Wash A",
+    "category": "other",
+    "group": "Savanna",
+    "source": "savanna_wash_a",
+    "icon": "session/portraits/pavements/savanna_wash_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_dirt_a",
+    "name": "Terra A",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_dirt_a",
+    "icon": "session/portraits/pavements/steppe_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_dirt_b",
+    "name": "Terra B",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_dirt_b",
+    "icon": "session/portraits/pavements/steppe_dirt_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_dirt_rocks_a",
+    "name": "Terra Pedras A",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_dirt_rocks_a",
+    "icon": "session/portraits/pavements/steppe_dirt_rocks_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_a",
+    "name": "Grama A",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_a",
+    "icon": "session/portraits/pavements/steppe_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_b",
+    "name": "Grama B",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_b",
+    "icon": "session/portraits/pavements/steppe_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_c",
+    "name": "Grama C",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_c",
+    "icon": "session/portraits/pavements/steppe_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_d",
+    "name": "Grama D",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_d",
+    "icon": "session/portraits/pavements/steppe_grass_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_dirt_33",
+    "name": "Grama Terra 33",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_dirt_33",
+    "icon": "session/portraits/pavements/steppe_grass_dirt_33.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_dirt_66",
+    "name": "Grama Terra 66",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_dirt_66",
+    "icon": "session/portraits/pavements/steppe_grass_dirt_66.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_grass_green_a",
+    "name": "Grama Verde A",
+    "category": "grass",
+    "group": "Steppe",
+    "source": "steppe_grass_green_a",
+    "icon": "session/portraits/pavements/steppe_grass_green_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_river_rocks",
+    "name": "Rio Pedras",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_river_rocks",
+    "icon": "session/portraits/pavements/steppe_river_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_river_rocks_dirt",
+    "name": "Rio Pedras Terra",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_river_rocks_dirt",
+    "icon": "session/portraits/pavements/steppe_river_rocks_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/steppe_river_rocks_wet",
+    "name": "Rio Pedras Úmido",
+    "category": "dirt",
+    "group": "Steppe",
+    "source": "steppe_river_rocks_wet",
+    "icon": "session/portraits/pavements/steppe_river_rocks_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sudd_flora_01",
+    "name": "Flora 01",
+    "category": "other",
+    "group": "Sudd",
+    "source": "sudd_flora_01",
+    "icon": "session/portraits/pavements/sudd_flora_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sudd_flora_02",
+    "name": "Flora 02",
+    "category": "other",
+    "group": "Sudd",
+    "source": "sudd_flora_02",
+    "icon": "session/portraits/pavements/sudd_flora_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sudd_flora_03",
+    "name": "Flora 03",
+    "category": "other",
+    "group": "Sudd",
+    "source": "sudd_flora_03",
+    "icon": "session/portraits/pavements/sudd_flora_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_cliff_a",
+    "name": "Temp Rocha A",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_cliff_a",
+    "icon": "session/portraits/pavements/temp_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_cliff_b",
+    "name": "Temp Rocha B",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_cliff_b",
+    "icon": "session/portraits/pavements/temp_cliff_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_cliff_c",
+    "name": "Temp Rocha C",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_cliff_c",
+    "icon": "session/portraits/pavements/temp_cliff_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_08_mod",
+    "name": "Temp Terra 08 Mod",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_dirt_08_mod",
+    "icon": "session/portraits/pavements/temp_dirt_08_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_a",
+    "name": "Temp Terra A",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_dirt_a",
+    "icon": "session/portraits/pavements/temp_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_gravel",
+    "name": "Temp Terra Cascalho",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_dirt_gravel",
+    "icon": "session/portraits/pavements/temp_dirt_gravel.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_gravel_b",
+    "name": "Temp Terra Cascalho B",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_dirt_gravel_b",
+    "icon": "session/portraits/pavements/temp_dirt_gravel_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_gravel_plants",
+    "name": "Temp Terra Cascalho Plants",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_dirt_gravel_plants",
+    "icon": "session/portraits/pavements/temp_dirt_gravel_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_farmland",
+    "name": "Temp Cultivo",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_farmland",
+    "icon": "session/portraits/pavements/temp_farmland.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_forest_01_mod",
+    "name": "Temp Floresta 01 Mod",
+    "category": "other",
+    "group": "Temperate",
+    "source": "temp_forest_01_mod",
+    "icon": "session/portraits/pavements/temp_forest_01_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_forestfloor_a",
+    "name": "Temp Solo de floresta A",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_forestfloor_a",
+    "icon": "session/portraits/pavements/temp_forestfloor_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_forestfloor_aut",
+    "name": "Temp Solo de floresta Aut",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_forestfloor_aut",
+    "icon": "session/portraits/pavements/temp_forestfloor_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_forestfloor_autumn",
+    "name": "Temp Solo de floresta Autumn",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_forestfloor_autumn",
+    "icon": "session/portraits/pavements/temp_forestfloor_autumn.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_forestfloor_pine",
+    "name": "Temp Solo de floresta Pine",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_forestfloor_pine",
+    "icon": "session/portraits/pavements/temp_forestfloor_pine.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass",
+    "name": "Temp Grama",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass",
+    "icon": "session/portraits/pavements/temp_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_01_mod",
+    "name": "Temp Grama 01 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_01_mod",
+    "icon": "session/portraits/pavements/temp_grass_01_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_02_mod",
+    "name": "Temp Grama 02 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_02_mod",
+    "icon": "session/portraits/pavements/temp_grass_02_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_03_mod",
+    "name": "Temp Grama 03 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_03_mod",
+    "icon": "session/portraits/pavements/temp_grass_03_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_04_mod",
+    "name": "Temp Grama 04 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_04_mod",
+    "icon": "session/portraits/pavements/temp_grass_04_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_05_mod",
+    "name": "Temp Grama 05 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_05_mod",
+    "icon": "session/portraits/pavements/temp_grass_05_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_06_mod",
+    "name": "Temp Grama 06 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_06_mod",
+    "icon": "session/portraits/pavements/temp_grass_06_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_07_mod",
+    "name": "Temp Grama 07 Mod",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_07_mod",
+    "icon": "session/portraits/pavements/temp_grass_07_mod.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_1",
+    "name": "Temp Grama 1",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_1",
+    "icon": "session/portraits/pavements/temp_grass_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_2",
+    "name": "Temp Grama 2",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_2",
+    "icon": "session/portraits/pavements/temp_grass_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_3",
+    "name": "Temp Grama 3",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_3",
+    "icon": "session/portraits/pavements/temp_grass_3.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_4",
+    "name": "Temp Grama 4",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_4",
+    "icon": "session/portraits/pavements/temp_grass_4.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_aut",
+    "name": "Temp Grama Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_aut",
+    "icon": "session/portraits/pavements/temp_grass_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_b",
+    "name": "Temp Grama B",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_b",
+    "icon": "session/portraits/pavements/temp_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_b_aut",
+    "name": "Temp Grama B Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_b_aut",
+    "icon": "session/portraits/pavements/temp_grass_b_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_c",
+    "name": "Temp Grama C",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_c",
+    "icon": "session/portraits/pavements/temp_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_c_aut",
+    "name": "Temp Grama C Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_c_aut",
+    "icon": "session/portraits/pavements/temp_grass_c_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_clovers",
+    "name": "Temp Grama Clovers",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_clovers",
+    "icon": "session/portraits/pavements/temp_grass_clovers.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_clovers_2",
+    "name": "Temp Grama Clovers 2",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_clovers_2",
+    "icon": "session/portraits/pavements/temp_grass_clovers_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_d",
+    "name": "Temp Grama D",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_d",
+    "icon": "session/portraits/pavements/temp_grass_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_d_aut",
+    "name": "Temp Grama D Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_d_aut",
+    "icon": "session/portraits/pavements/temp_grass_d_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_long",
+    "name": "Temp Grama Long",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_long",
+    "icon": "session/portraits/pavements/temp_grass_long.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_long_b",
+    "name": "Temp Grama Long B",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_long_b",
+    "icon": "session/portraits/pavements/temp_grass_long_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_long_b_aut",
+    "name": "Temp Grama Long B Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_long_b_aut",
+    "icon": "session/portraits/pavements/temp_grass_long_b_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_mossy",
+    "name": "Temp Grama Mossy",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_mossy",
+    "icon": "session/portraits/pavements/temp_grass_mossy.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_plants",
+    "name": "Temp Grama Plants",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_plants",
+    "icon": "session/portraits/pavements/temp_grass_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_plants_aut",
+    "name": "Temp Grama Plants Aut",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_plants_aut",
+    "icon": "session/portraits/pavements/temp_grass_plants_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_grass_wet",
+    "name": "Temp Grama Úmido",
+    "category": "grass",
+    "group": "Temperate",
+    "source": "temp_grass_wet",
+    "icon": "session/portraits/pavements/temp_grass_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_highlands",
+    "name": "Temp Highlands",
+    "category": "other",
+    "group": "Temperate",
+    "source": "temp_highlands",
+    "icon": "session/portraits/pavements/temp_highlands.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_highlands_aut",
+    "name": "Temp Highlands Aut",
+    "category": "other",
+    "group": "Temperate",
+    "source": "temp_highlands_aut",
+    "icon": "session/portraits/pavements/temp_highlands_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_mud_a",
+    "name": "Temp Lama A",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_mud_a",
+    "icon": "session/portraits/pavements/temp_mud_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_mud_plants",
+    "name": "Temp Lama Plants",
+    "category": "dirt",
+    "group": "Temperate",
+    "source": "temp_mud_plants",
+    "icon": "session/portraits/pavements/temp_mud_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_plants_bog",
+    "name": "Temp Plants Bog",
+    "category": "other",
+    "group": "Temperate",
+    "source": "temp_plants_bog",
+    "icon": "session/portraits/pavements/temp_plants_bog.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_plants_bog_aut",
+    "name": "Temp Plants Bog Aut",
+    "category": "other",
+    "group": "Temperate",
+    "source": "temp_plants_bog_aut",
+    "icon": "session/portraits/pavements/temp_plants_bog_aut.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_road",
+    "name": "Temp Estrada",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road",
+    "icon": "session/portraits/pavements/temp_road.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_aut",
+    "name": "Temp Estrada Aut",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_aut",
+    "icon": "session/portraits/pavements/temp_road_aut.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_broken",
+    "name": "Temp Estrada Broken",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_broken",
+    "icon": "session/portraits/pavements/temp_road_broken.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_broken_test",
+    "name": "Temp Estrada Broken Test",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_broken_test",
+    "icon": "session/portraits/pavements/temp_road_broken_test.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_muddy",
+    "name": "Temp Estrada Muddy",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_muddy",
+    "icon": "session/portraits/pavements/temp_road_muddy.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_overgrown",
+    "name": "Temp Estrada Overgrown",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_overgrown",
+    "icon": "session/portraits/pavements/temp_road_overgrown.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_road_overgrown_aut",
+    "name": "Temp Estrada Overgrown Aut",
+    "category": "path",
+    "group": "Temperate",
+    "source": "temp_road_overgrown_aut",
+    "icon": "session/portraits/pavements/temp_road_overgrown_aut.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temp_sea_rocks",
+    "name": "Temp Sea Pedras",
+    "category": "rock",
+    "group": "Temperate",
+    "source": "temp_sea_rocks",
+    "icon": "session/portraits/pavements/temp_sea_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_sea_weed",
+    "name": "Temp Sea Weed",
+    "category": "water",
+    "group": "Temperate",
+    "source": "temp_sea_weed",
+    "icon": "session/portraits/pavements/temp_sea_weed.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_farmland_01",
+    "name": "Autumn Cultivo 01",
+    "category": "dirt",
+    "group": "Temperate Autumn",
+    "source": "autumn_farmland_01",
+    "icon": "session/portraits/pavements/autumn_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_forestfloor_01",
+    "name": "Autumn Solo de floresta 01",
+    "category": "dirt",
+    "group": "Temperate Autumn",
+    "source": "autumn_forestfloor_01",
+    "icon": "session/portraits/pavements/autumn_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_forestfloor_02",
+    "name": "Autumn Solo de floresta 02",
+    "category": "dirt",
+    "group": "Temperate Autumn",
+    "source": "autumn_forestfloor_02",
+    "icon": "session/portraits/pavements/autumn_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_01",
+    "name": "Autumn Grama 01",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_01",
+    "icon": "session/portraits/pavements/autumn_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_02",
+    "name": "Autumn Grama 02",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_02",
+    "icon": "session/portraits/pavements/autumn_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_03",
+    "name": "Autumn Grama 03",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_03",
+    "icon": "session/portraits/pavements/autumn_grass_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_04",
+    "name": "Autumn Grama 04",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_04",
+    "icon": "session/portraits/pavements/autumn_grass_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_05",
+    "name": "Autumn Grama 05",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_05",
+    "icon": "session/portraits/pavements/autumn_grass_05.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_dirt_01",
+    "name": "Autumn Grama Terra 01",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_dirt_01",
+    "icon": "session/portraits/pavements/autumn_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_dirt_02",
+    "name": "Autumn Grama Terra 02",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_dirt_02",
+    "icon": "session/portraits/pavements/autumn_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_dirt_03",
+    "name": "Autumn Grama Terra 03",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_dirt_03",
+    "icon": "session/portraits/pavements/autumn_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_dirt_04",
+    "name": "Autumn Grama Terra 04",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_dirt_04",
+    "icon": "session/portraits/pavements/autumn_grass_dirt_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_grass_mud_01",
+    "name": "Autumn Grama Lama 01",
+    "category": "grass",
+    "group": "Temperate Autumn",
+    "source": "autumn_grass_mud_01",
+    "icon": "session/portraits/pavements/autumn_grass_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/autumn_mud_01",
+    "name": "Autumn Lama 01",
+    "category": "dirt",
+    "group": "Temperate Autumn",
+    "source": "autumn_mud_01",
+    "icon": "session/portraits/pavements/autumn_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_cliff_01",
+    "name": "Rocha 01",
+    "category": "rock",
+    "group": "Temperate Europe",
+    "source": "temperate_cliff_01",
+    "icon": "session/portraits/pavements/temperate_cliff_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_cliff_02",
+    "name": "Rocha 02",
+    "category": "rock",
+    "group": "Temperate Europe",
+    "source": "temperate_cliff_02",
+    "icon": "session/portraits/pavements/temperate_cliff_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_cliff_02_dover",
+    "name": "Rocha 02 Dover",
+    "category": "rock",
+    "group": "Temperate Europe",
+    "source": "temperate_cliff_02_dover",
+    "icon": "session/portraits/pavements/temperate_cliff_02_dover.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_farmland_01",
+    "name": "Cultivo 01",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_farmland_01",
+    "icon": "session/portraits/pavements/temperate_farmland_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_forestfloor_01",
+    "name": "Solo de floresta 01",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_forestfloor_01",
+    "icon": "session/portraits/pavements/temperate_forestfloor_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_forestfloor_01_autumn",
+    "name": "Solo de floresta 01 Autumn",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_forestfloor_01_autumn",
+    "icon": "session/portraits/pavements/temperate_forestfloor_01_autumn.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_forestfloor_02",
+    "name": "Solo de floresta 02",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_forestfloor_02",
+    "icon": "session/portraits/pavements/temperate_forestfloor_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_forestfloor_02_autumn",
+    "name": "Solo de floresta 02 Autumn",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_forestfloor_02_autumn",
+    "icon": "session/portraits/pavements/temperate_forestfloor_02_autumn.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_01",
+    "name": "Grama 01",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_01",
+    "icon": "session/portraits/pavements/temperate_grass_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_02",
+    "name": "Grama 02",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_02",
+    "icon": "session/portraits/pavements/temperate_grass_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_03",
+    "name": "Grama 03",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_03",
+    "icon": "session/portraits/pavements/temperate_grass_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_04",
+    "name": "Grama 04",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_04",
+    "icon": "session/portraits/pavements/temperate_grass_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_05",
+    "name": "Grama 05",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_05",
+    "icon": "session/portraits/pavements/temperate_grass_05.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_dirt_01",
+    "name": "Grama Terra 01",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_dirt_01",
+    "icon": "session/portraits/pavements/temperate_grass_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_dirt_02",
+    "name": "Grama Terra 02",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_dirt_02",
+    "icon": "session/portraits/pavements/temperate_grass_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_dirt_03",
+    "name": "Grama Terra 03",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_dirt_03",
+    "icon": "session/portraits/pavements/temperate_grass_dirt_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_dirt_04",
+    "name": "Grama Terra 04",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_dirt_04",
+    "icon": "session/portraits/pavements/temperate_grass_dirt_04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_grass_mud_01",
+    "name": "Grama Lama 01",
+    "category": "grass",
+    "group": "Temperate Europe",
+    "source": "temperate_grass_mud_01",
+    "icon": "session/portraits/pavements/temperate_grass_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_mud_01",
+    "name": "Lama 01",
+    "category": "dirt",
+    "group": "Temperate Europe",
+    "source": "temperate_mud_01",
+    "icon": "session/portraits/pavements/temperate_mud_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_paving_01",
+    "name": "Pavimento 01",
+    "category": "path",
+    "group": "Temperate Europe",
+    "source": "temperate_paving_01",
+    "icon": "session/portraits/pavements/temperate_paving_01.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temperate_paving_02",
+    "name": "Pavimento 02",
+    "category": "path",
+    "group": "Temperate Europe",
+    "source": "temperate_paving_02",
+    "icon": "session/portraits/pavements/temperate_paving_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temperate_paving_03",
+    "name": "Pavimento 03",
+    "category": "path",
+    "group": "Temperate Europe",
+    "source": "temperate_paving_03",
+    "icon": "session/portraits/pavements/temperate_paving_03.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temperate_paving_04",
+    "name": "Pavimento 04",
+    "category": "path",
+    "group": "Temperate Europe",
+    "source": "temperate_paving_04",
+    "icon": "session/portraits/pavements/temperate_paving_04.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/temperate_rocks_dirt_01",
+    "name": "Pedras Terra 01",
+    "category": "rock",
+    "group": "Temperate Europe",
+    "source": "temperate_rocks_dirt_01",
+    "icon": "session/portraits/pavements/temperate_rocks_dirt_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temperate_rocks_dirt_02",
+    "name": "Pedras Terra 02",
+    "category": "rock",
+    "group": "Temperate Europe",
+    "source": "temperate_rocks_dirt_02",
+    "icon": "session/portraits/pavements/temperate_rocks_dirt_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_beach_dry",
+    "name": "Praia Seco",
+    "category": "sand",
+    "group": "Tropic",
+    "source": "tropic_beach_dry",
+    "icon": "session/portraits/pavements/tropic_beach_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_beach_dry_plants",
+    "name": "Praia Seco Plants",
+    "category": "sand",
+    "group": "Tropic",
+    "source": "tropic_beach_dry_plants",
+    "icon": "session/portraits/pavements/tropic_beach_dry_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_beach_volcanic",
+    "name": "Praia Vulcânico",
+    "category": "sand",
+    "group": "Tropic",
+    "source": "tropic_beach_volcanic",
+    "icon": "session/portraits/pavements/tropic_beach_volcanic.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_beach_wet",
+    "name": "Praia Úmido",
+    "category": "sand",
+    "group": "Tropic",
+    "source": "tropic_beach_wet",
+    "icon": "session/portraits/pavements/tropic_beach_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_citytile_a",
+    "name": "Citytile A",
+    "category": "path",
+    "group": "Tropic",
+    "source": "tropic_citytile_a",
+    "icon": "session/portraits/pavements/tropic_citytile_a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/tropic_citytile_plants",
+    "name": "Citytile Plants",
+    "category": "path",
+    "group": "Tropic",
+    "source": "tropic_citytile_plants",
+    "icon": "session/portraits/pavements/tropic_citytile_plants.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_a",
+    "name": "Rocha A",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_a",
+    "icon": "session/portraits/pavements/tropic_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_a_plants",
+    "name": "Rocha A Plants",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_a_plants",
+    "icon": "session/portraits/pavements/tropic_cliff_a_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_b",
+    "name": "Rocha B",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_b",
+    "icon": "session/portraits/pavements/tropic_cliff_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_b_plants",
+    "name": "Rocha B Plants",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_b_plants",
+    "icon": "session/portraits/pavements/tropic_cliff_b_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_grass",
+    "name": "Rocha Grama",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_cliff_grass",
+    "icon": "session/portraits/pavements/tropic_cliff_grass.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_mud",
+    "name": "Rocha Lama",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_mud",
+    "icon": "session/portraits/pavements/tropic_cliff_mud.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_cliff_volcanic",
+    "name": "Rocha Vulcânico",
+    "category": "rock",
+    "group": "Tropic",
+    "source": "tropic_cliff_volcanic",
+    "icon": "session/portraits/pavements/tropic_cliff_volcanic.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_dirt_a",
+    "name": "Terra A",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_dirt_a",
+    "icon": "session/portraits/pavements/tropic_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_dirt_a_plants",
+    "name": "Terra A Plants",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_dirt_a_plants",
+    "icon": "session/portraits/pavements/tropic_dirt_a_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_dirt_b",
+    "name": "Terra B",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_dirt_b",
+    "icon": "session/portraits/pavements/tropic_dirt_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_dirt_b_plants",
+    "name": "Terra B Plants",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_dirt_b_plants",
+    "icon": "session/portraits/pavements/tropic_dirt_b_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_farmland",
+    "name": "Cultivo",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_farmland",
+    "icon": "session/portraits/pavements/tropic_farmland.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_forestfloor_a",
+    "name": "Solo de floresta A",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_forestfloor_a",
+    "icon": "session/portraits/pavements/tropic_forestfloor_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_a",
+    "name": "Grama A",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_a",
+    "icon": "session/portraits/pavements/tropic_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_b",
+    "name": "Grama B",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_b",
+    "icon": "session/portraits/pavements/tropic_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_c",
+    "name": "Grama C",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_c",
+    "icon": "session/portraits/pavements/tropic_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_d",
+    "name": "Grama D",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_d",
+    "icon": "session/portraits/pavements/tropic_grass_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_e",
+    "name": "Grama E",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_e",
+    "icon": "session/portraits/pavements/tropic_grass_e.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_f",
+    "name": "Grama F",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_f",
+    "icon": "session/portraits/pavements/tropic_grass_f.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_grass_plants",
+    "name": "Grama Plants",
+    "category": "grass",
+    "group": "Tropic",
+    "source": "tropic_grass_plants",
+    "icon": "session/portraits/pavements/tropic_grass_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_mud_a",
+    "name": "Lama A",
+    "category": "dirt",
+    "group": "Tropic",
+    "source": "tropic_mud_a",
+    "icon": "session/portraits/pavements/tropic_mud_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_ocean_coral",
+    "name": "Ocean Coral",
+    "category": "water",
+    "group": "Tropic",
+    "source": "tropic_ocean_coral",
+    "icon": "session/portraits/pavements/tropic_ocean_coral.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_ocean_depths",
+    "name": "Ocean Depths",
+    "category": "water",
+    "group": "Tropic",
+    "source": "tropic_ocean_depths",
+    "icon": "session/portraits/pavements/tropic_ocean_depths.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_plants",
+    "name": "Plants",
+    "category": "other",
+    "group": "Tropic",
+    "source": "tropic_plants",
+    "icon": "session/portraits/pavements/tropic_plants.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_plants_b",
+    "name": "Plants B",
+    "category": "other",
+    "group": "Tropic",
+    "source": "tropic_plants_b",
+    "icon": "session/portraits/pavements/tropic_plants_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_plants_c",
+    "name": "Plants C",
+    "category": "other",
+    "group": "Tropic",
+    "source": "tropic_plants_c",
+    "icon": "session/portraits/pavements/tropic_plants_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/tropic_swamp_a",
+    "name": "Swamp A",
+    "category": "other",
+    "group": "Tropic",
+    "source": "tropic_swamp_a",
+    "icon": "session/portraits/pavements/tropic_swamp_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cave_walls",
+    "name": "Cave Walls",
+    "category": "other",
+    "group": "Cliff",
+    "source": "cave_walls",
+    "icon": "session/portraits/pavements/cave_walls.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff volcanic coarse",
+    "name": "Rocha Vulcânico Coarse",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff volcanic coarse",
+    "icon": "session/portraits/pavements/cliff volcanic coarse.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff volcanic ground",
+    "name": "Rocha Vulcânico Ground",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff volcanic ground",
+    "icon": "session/portraits/pavements/cliff volcanic ground.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff volcanic light",
+    "name": "Rocha Vulcânico Claro",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff volcanic light",
+    "icon": "session/portraits/pavements/cliff volcanic light.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff4",
+    "name": "Cliff4",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff4",
+    "icon": "session/portraits/pavements/cliff4.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_canyon",
+    "name": "Rocha Canyon",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_canyon",
+    "icon": "session/portraits/pavements/cliff_canyon.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_dark_01",
+    "name": "Rocha Escuro 01",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_dark_01",
+    "icon": "session/portraits/pavements/cliff_dark_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_darkgray",
+    "name": "Rocha Darkgray",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_darkgray",
+    "icon": "session/portraits/pavements/cliff_darkgray.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_face2",
+    "name": "Rocha Face2",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_face2",
+    "icon": "session/portraits/pavements/cliff_face2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_face2_w",
+    "name": "Rocha Face2 W",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_face2_w",
+    "icon": "session/portraits/pavements/cliff_face2_w.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_face5",
+    "name": "Rocha Face5",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_face5",
+    "icon": "session/portraits/pavements/cliff_face5.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_granite",
+    "name": "Rocha Granite",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_granite",
+    "icon": "session/portraits/pavements/cliff_granite.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_greek",
+    "name": "Rocha Greek",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_greek",
+    "icon": "session/portraits/pavements/cliff_greek.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_petrified",
+    "name": "Rocha Petrified",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_petrified",
+    "icon": "session/portraits/pavements/cliff_petrified.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_rocky",
+    "name": "Rocha Rochoso",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_rocky",
+    "icon": "session/portraits/pavements/cliff_rocky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_rocky_b",
+    "name": "Rocha Rochoso B",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_rocky_b",
+    "icon": "session/portraits/pavements/cliff_rocky_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_rough_a",
+    "name": "Rocha Rough A",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_rough_a",
+    "icon": "session/portraits/pavements/cliff_rough_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/cliff_sedimentary",
+    "name": "Rocha Sedimentary",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "cliff_sedimentary",
+    "icon": "session/portraits/pavements/cliff_sedimentary.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_a",
+    "name": "Medit Rocha A",
+    "category": "rock",
+    "group": "Cliff",
+    "source": "medit_cliff_a",
+    "icon": "session/portraits/pavements/medit_cliff_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_cliff_beach_25",
+    "name": "Medit Rocha Praia 25",
+    "category": "sand",
+    "group": "Cliff",
+    "source": "medit_cliff_beach_25",
+    "icon": "session/portraits/pavements/medit_cliff_beach_25.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/clay_01",
+    "name": "Clay 01",
+    "category": "other",
+    "group": "Dirt",
+    "source": "clay_01",
+    "icon": "session/portraits/pavements/clay_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/clay_02",
+    "name": "Clay 02",
+    "category": "other",
+    "group": "Dirt",
+    "source": "clay_02",
+    "icon": "session/portraits/pavements/clay_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/clay_03",
+    "name": "Clay 03",
+    "category": "other",
+    "group": "Dirt",
+    "source": "clay_03",
+    "icon": "session/portraits/pavements/clay_03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_beach",
+    "name": "Terra Praia",
+    "category": "sand",
+    "group": "Dirt",
+    "source": "dirt_beach",
+    "icon": "session/portraits/pavements/dirt_beach.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_broken_rocks",
+    "name": "Terra Broken Pedras",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_broken_rocks",
+    "icon": "session/portraits/pavements/dirt_broken_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_brown_a",
+    "name": "Terra Marrom A",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_brown_a",
+    "icon": "session/portraits/pavements/dirt_brown_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_brown_b",
+    "name": "Terra Marrom B",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_brown_b",
+    "icon": "session/portraits/pavements/dirt_brown_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_brown_c",
+    "name": "Terra Marrom C",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_brown_c",
+    "icon": "session/portraits/pavements/dirt_brown_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_brown_d",
+    "name": "Terra Marrom D",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_brown_d",
+    "icon": "session/portraits/pavements/dirt_brown_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_brown_e",
+    "name": "Terra Marrom E",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_brown_e",
+    "icon": "session/portraits/pavements/dirt_brown_e.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_burned",
+    "name": "Terra Burned",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_burned",
+    "icon": "session/portraits/pavements/dirt_burned.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_cracked_b",
+    "name": "Terra Rachado B",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_cracked_b",
+    "icon": "session/portraits/pavements/dirt_cracked_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_flaky",
+    "name": "Terra Flaky",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_flaky",
+    "icon": "session/portraits/pavements/dirt_flaky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_gravel_mars",
+    "name": "Terra Cascalho Mars",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_gravel_mars",
+    "icon": "session/portraits/pavements/dirt_gravel_mars.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_hard",
+    "name": "Terra Hard",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_hard",
+    "icon": "session/portraits/pavements/dirt_hard.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_pebbles_wet",
+    "name": "Terra Pebbles Úmido",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_pebbles_wet",
+    "icon": "session/portraits/pavements/dirt_pebbles_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_rocks",
+    "name": "Terra Pedras",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_rocks",
+    "icon": "session/portraits/pavements/dirt_rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_rocks_a",
+    "name": "Terra Pedras A",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_rocks_a",
+    "icon": "session/portraits/pavements/dirt_rocks_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_rocky",
+    "name": "Terra Rochoso",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirt_rocky",
+    "icon": "session/portraits/pavements/dirt_rocky.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_rugged",
+    "name": "Terra Rugged",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_rugged",
+    "icon": "session/portraits/pavements/dirt_rugged.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_soft",
+    "name": "Terra Soft",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_soft",
+    "icon": "session/portraits/pavements/dirt_soft.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirt_temp",
+    "name": "Terra Temp",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirt_temp",
+    "icon": "session/portraits/pavements/dirt_temp.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirta",
+    "name": "Dirta",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirta",
+    "icon": "session/portraits/pavements/dirta.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirta_stones",
+    "name": "Dirta Pedras",
+    "category": "rock",
+    "group": "Dirt",
+    "source": "dirta_stones",
+    "icon": "session/portraits/pavements/dirta_stones.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirtc",
+    "name": "Dirtc",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirtc",
+    "icon": "session/portraits/pavements/dirtc.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirtd",
+    "name": "Dirtd",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirtd",
+    "icon": "session/portraits/pavements/dirtd.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirte",
+    "name": "Dirte",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "dirte",
+    "icon": "session/portraits/pavements/dirte.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/DirtTests",
+    "name": "Dirttests",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "DirtTests",
+    "icon": "session/portraits/pavements/DirtTests.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/DirtTests2",
+    "name": "Dirttests2",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "DirtTests2",
+    "icon": "session/portraits/pavements/DirtTests2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/DirtTests4",
+    "name": "Dirttests4",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "DirtTests4",
+    "icon": "session/portraits/pavements/DirtTests4.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_a",
+    "name": "Medit Terra A",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "medit_dirt_a",
+    "icon": "session/portraits/pavements/medit_dirt_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_dirt_dry",
+    "name": "Medit Terra Seco",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "medit_dirt_dry",
+    "icon": "session/portraits/pavements/medit_dirt_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/mud_flats",
+    "name": "Lama Flats",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "mud_flats",
+    "icon": "session/portraits/pavements/mud_flats.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/mud_slide",
+    "name": "Lama Slide",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "mud_slide",
+    "icon": "session/portraits/pavements/mud_slide.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/mud_slide_2",
+    "name": "Lama Slide 2",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "mud_slide_2",
+    "icon": "session/portraits/pavements/mud_slide_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/mud_temp",
+    "name": "Lama Temp",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "mud_temp",
+    "icon": "session/portraits/pavements/mud_temp.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_savanna_dirt_c",
+    "name": "New Savanna Terra C",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "new_savanna_dirt_c",
+    "icon": "session/portraits/pavements/new_savanna_dirt_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_savanna_dirt_d",
+    "name": "New Savanna Terra D",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "new_savanna_dirt_d",
+    "icon": "session/portraits/pavements/new_savanna_dirt_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_mud_mk1",
+    "name": "Temp Terra Lama Mk1",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "temp_dirt_mud_mk1",
+    "icon": "session/portraits/pavements/temp_dirt_mud_mk1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_mud_mk2",
+    "name": "Temp Terra Lama Mk2",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "temp_dirt_mud_mk2",
+    "icon": "session/portraits/pavements/temp_dirt_mud_mk2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/temp_dirt_mud_mk3",
+    "name": "Temp Terra Lama Mk3",
+    "category": "dirt",
+    "group": "Dirt",
+    "source": "temp_dirt_mud_mk3",
+    "icon": "session/portraits/pavements/temp_dirt_mud_mk3.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/forestfloor_dirty",
+    "name": "Solo de floresta Dirty",
+    "category": "dirt",
+    "group": "Forestfloor",
+    "source": "forestfloor_dirty",
+    "icon": "session/portraits/pavements/forestfloor_dirty.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/forestfloor_pine",
+    "name": "Solo de floresta Pine",
+    "category": "dirt",
+    "group": "Forestfloor",
+    "source": "forestfloor_pine",
+    "icon": "session/portraits/pavements/forestfloor_pine.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass b soft dirt 50",
+    "name": "Grama B Soft Terra 50",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass b soft dirt 50",
+    "icon": "session/portraits/pavements/grass b soft dirt 50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass1",
+    "name": "Grass1",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass1",
+    "icon": "session/portraits/pavements/grass1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass1_spring",
+    "name": "Grass1 Spring",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass1_spring",
+    "icon": "session/portraits/pavements/grass1_spring.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_dead",
+    "name": "Grama Dead",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_dead",
+    "icon": "session/portraits/pavements/grass_dead.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_field",
+    "name": "Grama Campo",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_field",
+    "icon": "session/portraits/pavements/grass_field.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_field_a",
+    "name": "Grama Campo A",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_field_a",
+    "icon": "session/portraits/pavements/grass_field_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_field_b",
+    "name": "Grama Campo B",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_field_b",
+    "icon": "session/portraits/pavements/grass_field_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_field_brown",
+    "name": "Grama Campo Marrom",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_field_brown",
+    "icon": "session/portraits/pavements/grass_field_brown.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_field_dry",
+    "name": "Grama Campo Seco",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_field_dry",
+    "icon": "session/portraits/pavements/grass_field_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_mediterranean_dry_1024test",
+    "name": "Grama Mediterranean Seco 1024test",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_mediterranean_dry_1024test",
+    "icon": "session/portraits/pavements/grass_mediterranean_dry_1024test.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_moss",
+    "name": "Grama Musgo",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_moss",
+    "icon": "session/portraits/pavements/grass_moss.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_stan_01",
+    "name": "Grama Stan 01",
+    "category": "grass",
+    "group": "Grass",
+    "source": "grass_stan_01",
+    "icon": "session/portraits/pavements/grass_stan_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_shrubs_a",
+    "name": "Medit Shrubs A",
+    "category": "other",
+    "group": "Grass",
+    "source": "medit_shrubs_a",
+    "icon": "session/portraits/pavements/medit_shrubs_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_savanna_grass_a",
+    "name": "New Savanna Grama A",
+    "category": "grass",
+    "group": "Grass",
+    "source": "new_savanna_grass_a",
+    "icon": "session/portraits/pavements/new_savanna_grass_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_savanna_grass_b",
+    "name": "New Savanna Grama B",
+    "category": "grass",
+    "group": "Grass",
+    "source": "new_savanna_grass_b",
+    "icon": "session/portraits/pavements/new_savanna_grass_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/new_savanna_grass_c",
+    "name": "New Savanna Grama C",
+    "category": "grass",
+    "group": "Grass",
+    "source": "new_savanna_grass_c",
+    "icon": "session/portraits/pavements/new_savanna_grass_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/peat_temp",
+    "name": "Peat Temp",
+    "category": "other",
+    "group": "Grass",
+    "source": "peat_temp",
+    "icon": "session/portraits/pavements/peat_temp.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_city_tile_02",
+    "name": "Medit City Tile 02",
+    "category": "path",
+    "group": "Road",
+    "source": "medit_city_tile_02",
+    "icon": "session/portraits/pavements/medit_city_tile_02.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/medit_city_tile_dirt",
+    "name": "Medit City Tile Terra",
+    "category": "path",
+    "group": "Road",
+    "source": "medit_city_tile_dirt",
+    "icon": "session/portraits/pavements/medit_city_tile_dirt.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road1",
+    "name": "Road1",
+    "category": "path",
+    "group": "Road",
+    "source": "road1",
+    "icon": "session/portraits/pavements/road1.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road2",
+    "name": "Road2",
+    "category": "path",
+    "group": "Road",
+    "source": "road2",
+    "icon": "session/portraits/pavements/road2.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_5",
+    "name": "Estrada 5",
+    "category": "path",
+    "group": "Road",
+    "source": "road_5",
+    "icon": "session/portraits/pavements/road_5.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_flat",
+    "name": "Estrada Flat",
+    "category": "path",
+    "group": "Road",
+    "source": "road_flat",
+    "icon": "session/portraits/pavements/road_flat.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_med",
+    "name": "Estrada Med",
+    "category": "path",
+    "group": "Road",
+    "source": "road_med",
+    "icon": "session/portraits/pavements/road_med.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_med_a",
+    "name": "Estrada Med A",
+    "category": "path",
+    "group": "Road",
+    "source": "road_med_a",
+    "icon": "session/portraits/pavements/road_med_a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_muddy",
+    "name": "Estrada Muddy",
+    "category": "path",
+    "group": "Road",
+    "source": "road_muddy",
+    "icon": "session/portraits/pavements/road_muddy.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_roman",
+    "name": "Estrada Roman",
+    "category": "path",
+    "group": "Road",
+    "source": "road_roman",
+    "icon": "session/portraits/pavements/road_roman.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_rome_a",
+    "name": "Estrada Rome A",
+    "category": "path",
+    "group": "Road",
+    "source": "road_rome_a",
+    "icon": "session/portraits/pavements/road_rome_a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_stones",
+    "name": "Estrada Pedras",
+    "category": "path",
+    "group": "Road",
+    "source": "road_stones",
+    "icon": "session/portraits/pavements/road_stones.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_tropic_b",
+    "name": "Estrada Tropic B",
+    "category": "path",
+    "group": "Road",
+    "source": "road_tropic_b",
+    "icon": "session/portraits/pavements/road_tropic_b.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_tropic_c",
+    "name": "Estrada Tropic C",
+    "category": "path",
+    "group": "Road",
+    "source": "road_tropic_c",
+    "icon": "session/portraits/pavements/road_tropic_c.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/road_tropic_d",
+    "name": "Estrada Tropic D",
+    "category": "path",
+    "group": "Road",
+    "source": "road_tropic_d",
+    "icon": "session/portraits/pavements/road_tropic_d.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/desert_sahara",
+    "name": "Sahara",
+    "category": "other",
+    "group": "Sand",
+    "source": "desert_sahara",
+    "icon": "session/portraits/pavements/desert_sahara.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/desert_wave",
+    "name": "Wave",
+    "category": "other",
+    "group": "Sand",
+    "source": "desert_wave",
+    "icon": "session/portraits/pavements/desert_wave.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/dirty_sand",
+    "name": "Dirty Areia",
+    "category": "sand",
+    "group": "Sand",
+    "source": "dirty_sand",
+    "icon": "session/portraits/pavements/dirty_sand.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand",
+    "name": "Areia",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand",
+    "icon": "session/portraits/pavements/sand.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_dune_a",
+    "name": "Areia Dune A",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_dune_a",
+    "icon": "session/portraits/pavements/sand_dune_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_dunes",
+    "name": "Areia Dunes",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_dunes",
+    "icon": "session/portraits/pavements/sand_dunes.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_sahara",
+    "name": "Areia Sahara",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_sahara",
+    "icon": "session/portraits/pavements/sand_sahara.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_scrub_100",
+    "name": "Areia Scrub 100",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_scrub_100",
+    "icon": "session/portraits/pavements/sand_scrub_100.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_scrub_25",
+    "name": "Areia Scrub 25",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_scrub_25",
+    "icon": "session/portraits/pavements/sand_scrub_25.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_scrub_50",
+    "name": "Areia Scrub 50",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_scrub_50",
+    "icon": "session/portraits/pavements/sand_scrub_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_scrub_75",
+    "name": "Areia Scrub 75",
+    "category": "sand",
+    "group": "Sand",
+    "source": "sand_scrub_75",
+    "icon": "session/portraits/pavements/sand_scrub_75.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_c",
+    "name": "Praia C",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_c",
+    "icon": "session/portraits/pavements/beach_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_cliff_a_50",
+    "name": "Praia Rocha A 50",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_cliff_a_50",
+    "icon": "session/portraits/pavements/beach_cliff_a_50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_cliff_a_75",
+    "name": "Praia Rocha A 75",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_cliff_a_75",
+    "icon": "session/portraits/pavements/beach_cliff_a_75.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_d",
+    "name": "Praia D",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_d",
+    "icon": "session/portraits/pavements/beach_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_scrub_25",
+    "name": "Praia Scrub 25",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_scrub_25",
+    "icon": "session/portraits/pavements/beach_scrub_25.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_scrub_50_",
+    "name": "Praia Scrub 50 ",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_scrub_50_",
+    "icon": "session/portraits/pavements/beach_scrub_50_.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/beach_scrub_75",
+    "name": "Praia Scrub 75",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "beach_scrub_75",
+    "icon": "session/portraits/pavements/beach_scrub_75.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grass_underwater_b",
+    "name": "Grama Underwater B",
+    "category": "grass",
+    "group": "Shoreline",
+    "source": "grass_underwater_b",
+    "icon": "session/portraits/pavements/grass_underwater_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_river_rocks_dry",
+    "name": "Medit Rio Pedras Seco",
+    "category": "rock",
+    "group": "Shoreline",
+    "source": "medit_river_rocks_dry",
+    "icon": "session/portraits/pavements/medit_river_rocks_dry.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/medit_river_rocks_wet",
+    "name": "Medit Rio Pedras Úmido",
+    "category": "rock",
+    "group": "Shoreline",
+    "source": "medit_river_rocks_wet",
+    "icon": "session/portraits/pavements/medit_river_rocks_wet.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ocean_medit_coral",
+    "name": "Ocean Medit Coral",
+    "category": "water",
+    "group": "Shoreline",
+    "source": "ocean_medit_coral",
+    "icon": "session/portraits/pavements/ocean_medit_coral.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_d",
+    "name": "Areia D",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_d",
+    "icon": "session/portraits/pavements/sand_d.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_grass_25",
+    "name": "Areia Grama 25",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_grass_25",
+    "icon": "session/portraits/pavements/sand_grass_25.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_path",
+    "name": "Areia Caminho",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_path",
+    "icon": "session/portraits/pavements/sand_path.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/sand_wavey",
+    "name": "Areia Wavey",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_wavey",
+    "icon": "session/portraits/pavements/sand_wavey.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_wet_a",
+    "name": "Areia Úmido A",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_wet_a",
+    "icon": "session/portraits/pavements/sand_wet_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/sand_wet_b",
+    "name": "Areia Úmido B",
+    "category": "sand",
+    "group": "Shoreline",
+    "source": "sand_wet_b",
+    "icon": "session/portraits/pavements/sand_wet_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/shoreline_stoney_a",
+    "name": "Margem Stoney A",
+    "category": "rock",
+    "group": "Shoreline",
+    "source": "shoreline_stoney_a",
+    "icon": "session/portraits/pavements/shoreline_stoney_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/path a",
+    "name": "Caminho A",
+    "category": "path",
+    "group": "Snow",
+    "source": "path a",
+    "icon": "session/portraits/pavements/path a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/snow 50",
+    "name": "Neve 50",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow 50",
+    "icon": "session/portraits/pavements/snow 50.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow forest",
+    "name": "Neve Floresta",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow forest",
+    "icon": "session/portraits/pavements/snow forest.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow grass 100",
+    "name": "Neve Grama 100",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow grass 100",
+    "icon": "session/portraits/pavements/snow grass 100.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow grass 2",
+    "name": "Neve Grama 2",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow grass 2",
+    "icon": "session/portraits/pavements/snow grass 2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow grass 75",
+    "name": "Neve Grama 75",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow grass 75",
+    "icon": "session/portraits/pavements/snow grass 75.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow rocks",
+    "name": "Neve Pedras",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow rocks",
+    "icon": "session/portraits/pavements/snow rocks.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow rough",
+    "name": "Neve Rough",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow rough",
+    "icon": "session/portraits/pavements/snow rough.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow",
+    "name": "Neve",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow",
+    "icon": "session/portraits/pavements/snow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow_01",
+    "name": "Neve 01",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow_01",
+    "icon": "session/portraits/pavements/snow_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow_02",
+    "name": "Neve 02",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow_02",
+    "icon": "session/portraits/pavements/snow_02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow_glacial_01",
+    "name": "Neve Glacial 01",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow_glacial_01",
+    "icon": "session/portraits/pavements/snow_glacial_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow_ice_01",
+    "name": "Neve Gelo 01",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow_ice_01",
+    "icon": "session/portraits/pavements/snow_ice_01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/snow_new",
+    "name": "Neve New",
+    "category": "snow",
+    "group": "Snow",
+    "source": "snow_new",
+    "icon": "session/portraits/pavements/snow_new.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/blackness",
+    "name": "Blackness",
+    "category": "other",
+    "group": "Special",
+    "source": "blackness",
+    "icon": "session/portraits/pavements/blackness.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/blue",
+    "name": "Azul",
+    "category": "other",
+    "group": "Special",
+    "source": "blue",
+    "icon": "session/portraits/pavements/blue.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/bridge_wood_a",
+    "name": "Bridge Wood A",
+    "category": "other",
+    "group": "Special",
+    "source": "bridge_wood_a",
+    "icon": "session/portraits/pavements/bridge_wood_a.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/bridge_wood_b",
+    "name": "Bridge Wood B",
+    "category": "other",
+    "group": "Special",
+    "source": "bridge_wood_b",
+    "icon": "session/portraits/pavements/bridge_wood_b.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/bridge_wood_c",
+    "name": "Bridge Wood C",
+    "category": "other",
+    "group": "Special",
+    "source": "bridge_wood_c",
+    "icon": "session/portraits/pavements/bridge_wood_c.png",
+    "mode": "floor"
+  },
+  {
+    "template": "structures/pavements/brown",
+    "name": "Marrom",
+    "category": "other",
+    "group": "Special",
+    "source": "brown",
+    "icon": "session/portraits/pavements/brown.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/farmland_a",
+    "name": "Cultivo A",
+    "category": "dirt",
+    "group": "Special",
+    "source": "farmland_a",
+    "icon": "session/portraits/pavements/farmland_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/furrows_dirt",
+    "name": "Furrows Terra",
+    "category": "dirt",
+    "group": "Special",
+    "source": "furrows_dirt",
+    "icon": "session/portraits/pavements/furrows_dirt.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/furrows_fall",
+    "name": "Furrows Fall",
+    "category": "dirt",
+    "group": "Special",
+    "source": "furrows_fall",
+    "icon": "session/portraits/pavements/furrows_fall.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/furrows_spring",
+    "name": "Furrows Spring",
+    "category": "dirt",
+    "group": "Special",
+    "source": "furrows_spring",
+    "icon": "session/portraits/pavements/furrows_spring.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/furrows_spring_b",
+    "name": "Furrows Spring B",
+    "category": "dirt",
+    "group": "Special",
+    "source": "furrows_spring_b",
+    "icon": "session/portraits/pavements/furrows_spring_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/furrows_summer",
+    "name": "Furrows Summer",
+    "category": "dirt",
+    "group": "Special",
+    "source": "furrows_summer",
+    "icon": "session/portraits/pavements/furrows_summer.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/gray",
+    "name": "Cinza",
+    "category": "other",
+    "group": "Special",
+    "source": "gray",
+    "icon": "session/portraits/pavements/gray.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/green",
+    "name": "Verde",
+    "category": "other",
+    "group": "Special",
+    "source": "green",
+    "icon": "session/portraits/pavements/green.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grid_subdiv",
+    "name": "Grid Subdiv",
+    "category": "other",
+    "group": "Special",
+    "source": "grid_subdiv",
+    "icon": "session/portraits/pavements/grid_subdiv.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/grid_white",
+    "name": "Grid Branco",
+    "category": "other",
+    "group": "Special",
+    "source": "grid_white",
+    "icon": "session/portraits/pavements/grid_white.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/light blue",
+    "name": "Claro Azul",
+    "category": "other",
+    "group": "Special",
+    "source": "light blue",
+    "icon": "session/portraits/pavements/light blue.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/neon green",
+    "name": "Neon Verde",
+    "category": "other",
+    "group": "Special",
+    "source": "neon green",
+    "icon": "session/portraits/pavements/neon green.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/purple",
+    "name": "Purple",
+    "category": "other",
+    "group": "Special",
+    "source": "purple",
+    "icon": "session/portraits/pavements/purple.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/red",
+    "name": "Vermelho",
+    "category": "other",
+    "group": "Special",
+    "source": "red",
+    "icon": "session/portraits/pavements/red.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/whiteness",
+    "name": "Whiteness",
+    "category": "other",
+    "group": "Special",
+    "source": "whiteness",
+    "icon": "session/portraits/pavements/whiteness.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/yellow",
+    "name": "Amarelo",
+    "category": "other",
+    "group": "Special",
+    "source": "yellow",
+    "icon": "session/portraits/pavements/yellow.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/fissures",
+    "name": "Fissures",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "fissures",
+    "icon": "session/portraits/pavements/fissures.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaHard",
+    "name": "Lavahard",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaHard",
+    "icon": "session/portraits/pavements/LavaHard.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest01",
+    "name": "Lavatest01",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest01",
+    "icon": "session/portraits/pavements/LavaTest01.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest02",
+    "name": "Lavatest02",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest02",
+    "icon": "session/portraits/pavements/LavaTest02.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest03",
+    "name": "Lavatest03",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest03",
+    "icon": "session/portraits/pavements/LavaTest03.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest04",
+    "name": "Lavatest04",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest04",
+    "icon": "session/portraits/pavements/LavaTest04.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest05",
+    "name": "Lavatest05",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest05",
+    "icon": "session/portraits/pavements/LavaTest05.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/LavaTest06",
+    "name": "Lavatest06",
+    "category": "other",
+    "group": "Special Lava",
+    "source": "LavaTest06",
+    "icon": "session/portraits/pavements/LavaTest06.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/rock_metamorphic",
+    "name": "Pedra Metamorphic",
+    "category": "rock",
+    "group": "Special Lava",
+    "source": "rock_metamorphic",
+    "icon": "session/portraits/pavements/rock_metamorphic.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/corral_c",
+    "name": "Corral C",
+    "category": "other",
+    "group": "Water",
+    "source": "corral_c",
+    "icon": "session/portraits/pavements/corral_c.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ocean_rock_a",
+    "name": "Ocean Pedra A",
+    "category": "rock",
+    "group": "Water",
+    "source": "ocean_rock_a",
+    "icon": "session/portraits/pavements/ocean_rock_a.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ocean_rock_b",
+    "name": "Ocean Pedra B",
+    "category": "rock",
+    "group": "Water",
+    "source": "ocean_rock_b",
+    "icon": "session/portraits/pavements/ocean_rock_b.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/ocean_rock_deep",
+    "name": "Ocean Pedra Deep",
+    "category": "rock",
+    "group": "Water",
+    "source": "ocean_rock_deep",
+    "icon": "session/portraits/pavements/ocean_rock_deep.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/water_1",
+    "name": "Água 1",
+    "category": "water",
+    "group": "Water",
+    "source": "water_1",
+    "icon": "session/portraits/pavements/water_1.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/water_2",
+    "name": "Água 2",
+    "category": "water",
+    "group": "Water",
+    "source": "water_2",
+    "icon": "session/portraits/pavements/water_2.png",
+    "mode": "paint"
+  },
+  {
+    "template": "structures/pavements/water_3",
+    "name": "Água 3",
+    "category": "water",
+    "group": "Water",
+    "source": "water_3",
+    "icon": "session/portraits/pavements/water_3.png",
+    "mode": "paint"
+  }
+]

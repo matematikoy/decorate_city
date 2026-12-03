@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Aegean Terra Pedras 01</GenericName>
+    <Icon>pavements/aegean_dirt_rocks_01.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/aegean_dirt_rocks_01.xml</Actor>
+  </VisualActor>
+</Entity>

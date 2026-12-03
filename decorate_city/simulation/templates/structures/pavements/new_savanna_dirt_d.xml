@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>New Savanna Terra D</GenericName>
+    <Icon>pavements/new_savanna_dirt_d.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/new_savanna_dirt_d.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

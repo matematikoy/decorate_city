@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Riparian Seco</GenericName>
+    <Icon>pavements/savanna_riparian_dry.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/savanna_riparian_dry.xml</Actor>
+  </VisualActor>
+</Entity>

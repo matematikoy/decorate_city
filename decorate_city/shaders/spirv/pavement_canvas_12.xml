@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<program type="spirv">
+  <vertex file="spirv/canvas_bade2d292977c25e998115eaaa8433aabc79b851bb2598342acc73670e15d15a.vs.spv">
+    <stream attribute="a_vertex" location="0" name="pos" />
+    <stream attribute="a_normal" location="1" name="normal" />
+    <stream attribute="a_uv0" location="2" name="uv0" />
+    <descriptor_sets>
+      <descriptor_set set="0">
+        <binding binding="0" size="160" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+        </binding>
+      </descriptor_set>
+    </descriptor_sets>
+  </vertex>
+  <fragment file="spirv/canvas_9aa4f35b2f9943811978451ce9d27e2602fd4fcbcbbc707d8fe4d43f5ec2a31f.fs.spv">
+    <push_constant name="shadingColor" offset="0" size="16" />
+    <push_constant name="textureTransform" offset="16" size="8" />
+    <descriptor_sets>
+      <descriptor_set set="0">
+        <binding binding="0" size="160" type="uniform">
+          <member name="ambient" offset="0" size="12" />
+          <member name="transform" offset="16" size="64" />
+          <member name="cameraPos" offset="80" size="12" />
+          <member name="sunDir" offset="96" size="12" />
+          <member name="sunColor" offset="112" size="12" />
+          <member name="fogColor" offset="128" size="12" />
+          <member name="fogParams" offset="144" size="8" />
+          <member name="losTransform" offset="152" size="8" />
+        </binding>
+      </descriptor_set>
+      <descriptor_set set="1">
+        <binding binding="0" name="canvasTex" type="sampler2D" />
+        <binding binding="4" name="losTex" type="sampler2D" />
+      </descriptor_set>
+    </descriptor_sets>
+  </fragment>
+</program>

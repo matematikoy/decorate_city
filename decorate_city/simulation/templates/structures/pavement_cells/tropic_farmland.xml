@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Cultivo</GenericName>
+    <Icon>pavements/tropic_farmland.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/tropic_farmland.xml</Actor>
+  </VisualActor>
+</Entity>

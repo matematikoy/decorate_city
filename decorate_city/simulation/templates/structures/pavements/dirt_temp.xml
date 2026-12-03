@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Terra Temp</GenericName>
+    <Icon>pavements/dirt_temp.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/dirt_temp.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

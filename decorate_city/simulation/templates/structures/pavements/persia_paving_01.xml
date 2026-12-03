@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Pavimento 01</GenericName>
+    <Icon>pavements/persia_paving_01.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/persia_paving_01.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

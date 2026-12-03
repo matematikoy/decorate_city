@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Temp Terra Cascalho Plants</GenericName>
+    <Icon>pavements/temp_dirt_gravel_plants.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/temp_dirt_gravel_plants.xml</Actor>
+  </VisualActor>
+</Entity>

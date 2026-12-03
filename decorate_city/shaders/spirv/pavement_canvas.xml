@@ -1,0 +1,381 @@
+<?xml version='1.0' encoding='utf-8'?>
+<programs>
+  <program file="spirv/pavement_canvas_0.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_1.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_2.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_3.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_4.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_5.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_6.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_7.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_8.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_9.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_10.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_11.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="MODE_WIREFRAME" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_12.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_13.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_14.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_15.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_16.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_17.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_18.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_19.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_20.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_21.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_22.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_23.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="PASS_REFLECTIONS" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_24.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_25.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_26.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_27.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_28.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_29.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_30.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_31.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_PCF" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_32.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="SHADOWS_CASCADE_COUNT" value="1" />
+      <define name="USE_SHADOW" value="1" />
+      <define name="USE_SHADOW_SAMPLER" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_33.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_34.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_DESCRIPTOR_INDEXING" value="1" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+  <program file="spirv/pavement_canvas_35.xml" type="spirv">
+    <defines>
+      <define name="DECAL" value="1" />
+      <define name="RENDER_DEBUG_MODE" value="RENDER_DEBUG_MODE_NONE" />
+      <define name="USE_NORMAL_MAP" value="1" />
+      <define name="USE_SPECULAR_MAP" value="1" />
+    </defines>
+  </program>
+</programs>

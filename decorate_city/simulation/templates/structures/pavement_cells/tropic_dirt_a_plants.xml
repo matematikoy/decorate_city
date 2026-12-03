@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra A Plants</GenericName>
+    <Icon>pavements/tropic_dirt_a_plants.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/tropic_dirt_a_plants.xml</Actor>
+  </VisualActor>
+</Entity>

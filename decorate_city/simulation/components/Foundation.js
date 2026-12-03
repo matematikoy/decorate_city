@@ -25,7 +25,7 @@ Foundation.prototype.Init = function()
 
 Foundation.prototype.Serialize = function()
 {
-	let ret = Object.assign({}, this);
+	const ret = Object.assign({}, this);
 	ret.previewEntity = INVALID_ENTITY;
 	return ret;
 };
@@ -45,30 +45,18 @@ Foundation.prototype.InitialiseConstruction = function(template)
 {
 	this.finalTemplateName = template;
 
-	// this.isDecorative = this.finalTemplateName.startsWith("template_decorate");
-
-	let cmpTemplateManager = Engine.QueryInterface(SYSTEM_ENTITY, IID_TemplateManager);
-	let templateData = cmpTemplateManager.GetTemplate(this.finalTemplateName);
-
-	let rawClasses = templateData?.Identity?.Classes;
-	let classString = typeof rawClasses === "object" && rawClasses._string
-		? rawClasses._string
-		: "";
-
-
-	this.isDecorative = classString.split(" ").includes("Decorative");
-
-
-	let cmpCost = Engine.QueryInterface(this.entity, IID_Cost);
+	// Remember the cost here, so if it changes after construction begins (from auras or technologies)
+	// we will use the correct values to refund partial construction costs.
+	const cmpCost = Engine.QueryInterface(this.entity, IID_Cost);
 	if (!cmpCost)
 		error("A foundation, from " + template + ", must have a cost component to know the build time");
 
 	this.costs = cmpCost.GetResourceCosts();
+
 	this.maxProgress = 0;
+
 	this.initialised = true;
 };
-
-
 
 /**
  * Moving the revelation logic from Build to here makes the building sink if
@@ -76,7 +64,7 @@ Foundation.prototype.InitialiseConstruction = function(template)
  */
 Foundation.prototype.OnHealthChanged = function(msg)
 {
-	let cmpPosition = Engine.QueryInterface(this.previewEntity, IID_Position);
+	const cmpPosition = Engine.QueryInterface(this.previewEntity, IID_Position);
 	if (cmpPosition)
 		cmpPosition.SetConstructionProgress(this.GetBuildProgress());
 
@@ -88,7 +76,7 @@ Foundation.prototype.OnHealthChanged = function(msg)
  */
 Foundation.prototype.GetBuildProgress = function()
 {
-	let cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
+	const cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
 	if (!cmpHealth)
 		return 0;
 
@@ -122,7 +110,7 @@ Foundation.prototype.OnOwnershipChanged = function(msg)
 {
 	if (msg.to != INVALID_PLAYER && this.previewEntity != INVALID_ENTITY)
 	{
-		let cmpPreviewOwnership = Engine.QueryInterface(this.previewEntity, IID_Ownership);
+		const cmpPreviewOwnership = Engine.QueryInterface(this.previewEntity, IID_Ownership);
 		if (cmpPreviewOwnership)
 			cmpPreviewOwnership.SetOwner(msg.to);
 		return;
@@ -140,14 +128,14 @@ Foundation.prototype.OnOwnershipChanged = function(msg)
 	if (this.IsFinished())
 		return;
 
-	let cmpPlayer = QueryPlayerIDInterface(msg.from);
-	let cmpStatisticsTracker = QueryPlayerIDInterface(msg.from, IID_StatisticsTracker);
+	const cmpPlayer = QueryPlayerIDInterface(msg.from);
+	const cmpStatisticsTracker = QueryPlayerIDInterface(msg.from, IID_StatisticsTracker);
 
 	// Refund a portion of the construction cost, proportional
 	// to the amount of build progress remaining.
-	for (let r in this.costs)
+	for (const r in this.costs)
 	{
-		let scaled = Math.ceil(this.costs[r] * (1.0 - this.maxProgress));
+		const scaled = Math.ceil(this.costs[r] * (1.0 - this.maxProgress));
 		if (scaled)
 		{
 			if (cmpPlayer)
@@ -164,7 +152,7 @@ Foundation.prototype.OnOwnershipChanged = function(msg)
 Foundation.prototype.AddBuilders = function(builders)
 {
 	let changed = false;
-	for (let builder of builders)
+	for (const builder of builders)
 		changed = this.AddBuilderHelper(builder) || changed;
 
 	if (changed)
@@ -180,12 +168,12 @@ Foundation.prototype.AddBuilderHelper = function(builderEnt)
 	if (this.builders.has(builderEnt))
 		return false;
 
-	let cmpBuilder = Engine.QueryInterface(builderEnt, IID_Builder) ||
+	const cmpBuilder = Engine.QueryInterface(builderEnt, IID_Builder) ||
 		Engine.QueryInterface(this.entity, IID_AutoBuildable);
 	if (!cmpBuilder)
 		return false;
 
-	let buildRate = cmpBuilder.GetRate();
+	const buildRate = cmpBuilder.GetRate();
 	this.builders.set(builderEnt, buildRate);
 	this.totalBuilderRate += buildRate;
 
@@ -221,7 +209,7 @@ Foundation.prototype.HandleBuildersChanged = function()
 {
 	this.SetBuildMultiplier();
 
-	let cmpVisual = Engine.QueryInterface(this.entity, IID_Visual);
+	const cmpVisual = Engine.QueryInterface(this.entity, IID_Visual);
 	if (cmpVisual)
 		cmpVisual.SetVariable("numbuilders", this.GetNumBuilders());
 
@@ -245,9 +233,9 @@ Foundation.prototype.SetBuildMultiplier = function()
 
 Foundation.prototype.GetBuildTime = function()
 {
-	let timeLeft = (1 - this.GetBuildProgress()) * Engine.QueryInterface(this.entity, IID_Cost).GetBuildTime();
-	let rate = this.totalBuilderRate * this.buildMultiplier;
-	let rateNew = (this.totalBuilderRate + 1) * this.CalculateBuildMultiplier(this.GetNumBuilders() + 1);
+	const timeLeft = (1 - this.GetBuildProgress()) * Engine.QueryInterface(this.entity, IID_Cost).GetBuildTime();
+	const rate = this.totalBuilderRate * this.buildMultiplier;
+	const rateNew = (this.totalBuilderRate + 1) * this.CalculateBuildMultiplier(this.GetNumBuilders() + 1);
 	return {
 		// Avoid division by zero, in particular 0/0 = NaN which isn't reliably serialized
 		"timeRemaining": rate ? timeLeft / rate : 0,
@@ -263,56 +251,50 @@ Foundation.prototype.Commit = function()
 	if (this.committed)
 		return false;
 
-	let cmpObstruction = Engine.QueryInterface(this.entity, IID_Obstruction);
-		if (cmpObstruction)
+	const cmpObstruction = Engine.QueryInterface(this.entity, IID_Obstruction);
+	if (cmpObstruction && cmpObstruction.GetBlockMovementFlag(true))
+	{
+		for (const ent of cmpObstruction.GetEntitiesDeletedUponConstruction())
+			Engine.DestroyEntity(ent);
+
+		const cmpTemplateManager = Engine.QueryInterface(SYSTEM_ENTITY, IID_TemplateManager);
+		const classes = cmpTemplateManager.GetTemplate(this.finalTemplateName)?.Identity?.Classes?._string;
+		const isDecorative = classes?.split(/\s+/).includes("Decorative");
+		const collisions = cmpObstruction.GetEntitiesBlockingConstruction().filter(entity =>
+			!isDecorative || !Engine.QueryInterface(entity, IID_Identity)?.GetClassesList().includes("Structure"));
+		if (collisions.length)
 		{
-			// Obter as entidades que estão bloqueando a construção do PAREDE/FUNDAÇÃO.
-			// Note que GetEntitiesBlockingConstruction() considera BlockFoundation do alvo.
-			// Precisamos, portanto, ajustar a lógica *depois* que as colisões são detectadas.
-			let collisions = cmpObstruction.GetEntitiesBlockingConstruction();
+			for (const ent of collisions)
+			{
+				const cmpUnitAI = Engine.QueryInterface(ent, IID_UnitAI);
+				if (cmpUnitAI)
+					cmpUnitAI.LeaveFoundation(this.entity);
 
-			// Se a fundação *não* é decorativa, aplicamos a lógica de bloqueio padrão.
-			if (!this.isDecorative)
-			{
-				if (collisions.length)
-				{
-					for (let ent of collisions)
-					{
-						let cmpUnitAI = Engine.QueryInterface(ent, IID_UnitAI);
-						if (cmpUnitAI)
-							cmpUnitAI.LeaveFoundation(this.entity);
-					}
-					return false; // Bloqueia a construção para fundações não decorativas
-				}
-				// Se não há colisões, ou se não for decorativo, permitir o movimento/pathfinding
-				cmpObstruction.SetDisableBlockMovementPathfinding(false, false, -1);
+				// TODO: What if an obstruction has no UnitAI?
 			}
-			else // Se a fundação *é* decorativa
-			{
-				for (let ent of collisions)
-				{
-					let cmpIdentity = Engine.QueryInterface(ent, IID_Identity);
-					// Se a entidade colidida NÃO é uma Structure, então ainda bloqueamos.
-					// (Ex: não permitir pavimento sobre unidades ou recursos que não sejam estruturas).
-					if (!cmpIdentity || !cmpIdentity.GetClassesList().includes("Structure"))
-					{
-						return false;
-					}
-					// Se for uma Structure, a permissão para sobrepor é concedida implicitamente
-					// ao não retornar 'false' aqui.
-				}
-				// Para decorativos, não há necessidade de chamar SetDisableBlockMovementPathfinding(false, false, -1)
-				// pois seus próprios templates de Obstruction já têm BlockMovement/BlockPathfinding como false.
-			}
+
+			// TODO: maybe we should tell the builder to use a special
+			// animation to indicate they're waiting for people to get
+			// out the way
+
+			return false;
 		}
+	}
 
-	let cmpTrigger = Engine.QueryInterface(SYSTEM_ENTITY, IID_Trigger);
+	// The obstruction always blocks new foundations/construction,
+	// but we've temporarily allowed units to walk all over it
+	// (via CCmpTemplateManager). Now we need to remove that temporary
+	// blocker-disabling, so that we'll perform standard unit blocking instead.
+	if (cmpObstruction)
+		cmpObstruction.SetDisableBlockMovementPathfinding(false, false, -1);
+
+	const cmpTrigger = Engine.QueryInterface(SYSTEM_ENTITY, IID_Trigger);
 	cmpTrigger.CallEvent("OnConstructionStarted", {
 		"foundation": this.entity,
 		"template": this.finalTemplateName
 	});
 
-	let cmpFoundationVisual = Engine.QueryInterface(this.entity, IID_Visual);
+	const cmpFoundationVisual = Engine.QueryInterface(this.entity, IID_Visual);
 	if (cmpFoundationVisual)
 		cmpFoundationVisual.SelectAnimation("scaffold", false, 1.0);
 
@@ -336,13 +318,13 @@ Foundation.prototype.Build = function(builderEnt, work)
 	if (!this.committed && !this.Commit())
 		return;
 
-	let cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
+	const cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
 	if (!cmpHealth)
 	{
 		error("Foundation " + this.entity + " does not have a health component.");
 		return;
 	}
-	let deltaHP = work * this.GetBuildRate() * this.buildMultiplier;
+	const deltaHP = work * this.GetBuildRate() * this.buildMultiplier;
 	if (deltaHP > 0)
 		cmpHealth.Increase(deltaHP);
 
@@ -355,9 +337,9 @@ Foundation.prototype.Build = function(builderEnt, work)
 
 	if (this.maxProgress >= 1.0)
 	{
-		let cmpPlayerStatisticsTracker = QueryOwnerInterface(this.entity, IID_StatisticsTracker);
+		const cmpPlayerStatisticsTracker = QueryOwnerInterface(this.entity, IID_StatisticsTracker);
 
-		let building = ChangeEntityTemplate(this.entity, this.finalTemplateName);
+		const building = ChangeEntityTemplate(this.entity, this.finalTemplateName);
 
 		if (cmpPlayerStatisticsTracker)
 			cmpPlayerStatisticsTracker.IncreaseConstructedBuildingsCounter(building);
@@ -367,9 +349,9 @@ Foundation.prototype.Build = function(builderEnt, work)
 		Engine.PostMessage(this.entity, MT_ConstructionFinished,
 			{ "entity": this.entity, "newentity": building });
 
-		for (let builder of this.GetBuilders())
+		for (const builder of this.GetBuilders())
 		{
-			let cmpUnitAIBuilder = Engine.QueryInterface(builder, IID_UnitAI);
+			const cmpUnitAIBuilder = Engine.QueryInterface(builder, IID_UnitAI);
 			if (cmpUnitAIBuilder)
 				cmpUnitAIBuilder.ConstructionFinished({ "entity": this.entity, "newentity": building });
 		}
@@ -378,8 +360,8 @@ Foundation.prototype.Build = function(builderEnt, work)
 
 Foundation.prototype.GetBuildRate = function()
 {
-	let cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
-	let cmpCost = Engine.QueryInterface(this.entity, IID_Cost);
+	const cmpHealth = Engine.QueryInterface(this.entity, IID_Health);
+	const cmpCost = Engine.QueryInterface(this.entity, IID_Cost);
 	// Return infinity for instant structure conversion
 	return cmpHealth.GetMaxHitpoints() / cmpCost.GetBuildTime();
 };
@@ -398,13 +380,13 @@ Foundation.prototype.CreateConstructionPreview = function()
 	if (!this.committed)
 		return;
 
-	let cmpFoundationVisual = Engine.QueryInterface(this.entity, IID_Visual);
+	const cmpFoundationVisual = Engine.QueryInterface(this.entity, IID_Visual);
 	if (!cmpFoundationVisual || !cmpFoundationVisual.HasConstructionPreview())
 		return;
 
 	this.previewEntity = Engine.AddLocalEntity("construction|"+this.finalTemplateName);
-	let cmpFoundationOwnership = Engine.QueryInterface(this.entity, IID_Ownership);
-	let cmpPreviewOwnership = Engine.QueryInterface(this.previewEntity, IID_Ownership);
+	const cmpFoundationOwnership = Engine.QueryInterface(this.entity, IID_Ownership);
+	const cmpPreviewOwnership = Engine.QueryInterface(this.previewEntity, IID_Ownership);
 	if (cmpFoundationOwnership && cmpPreviewOwnership)
 		cmpPreviewOwnership.SetOwner(cmpFoundationOwnership.GetOwner());
 
@@ -412,21 +394,21 @@ Foundation.prototype.CreateConstructionPreview = function()
 	// Maybe it makes more sense to simply delete it then?
 
 	// Initially hide the preview underground
-	let cmpPreviewPosition = Engine.QueryInterface(this.previewEntity, IID_Position);
-	let cmpFoundationPosition = Engine.QueryInterface(this.entity, IID_Position);
+	const cmpPreviewPosition = Engine.QueryInterface(this.previewEntity, IID_Position);
+	const cmpFoundationPosition = Engine.QueryInterface(this.entity, IID_Position);
 	if (cmpPreviewPosition && cmpFoundationPosition)
 	{
-		let rot = cmpFoundationPosition.GetRotation();
+		const rot = cmpFoundationPosition.GetRotation();
 		cmpPreviewPosition.SetYRotation(rot.y);
 		cmpPreviewPosition.SetXZRotation(rot.x, rot.z);
 
-		let pos = cmpFoundationPosition.GetPosition2D();
+		const pos = cmpFoundationPosition.GetPosition2D();
 		cmpPreviewPosition.JumpTo(pos.x, pos.y);
 
 		cmpPreviewPosition.SetConstructionProgress(this.GetBuildProgress());
 	}
 
-	let cmpPreviewVisual = Engine.QueryInterface(this.previewEntity, IID_Visual);
+	const cmpPreviewVisual = Engine.QueryInterface(this.previewEntity, IID_Visual);
 	if (cmpPreviewVisual && cmpFoundationVisual)
 	{
 		cmpPreviewVisual.SetActorSeed(cmpFoundationVisual.GetActorSeed());
@@ -436,7 +418,7 @@ Foundation.prototype.CreateConstructionPreview = function()
 
 Foundation.prototype.OnEntityRenamed = function(msg)
 {
-	let cmpFoundationNew = Engine.QueryInterface(msg.newentity, IID_Foundation);
+	const cmpFoundationNew = Engine.QueryInterface(msg.newentity, IID_Foundation);
 	if (cmpFoundationNew)
 		cmpFoundationNew.AddBuilders(this.GetBuilders());
 };
@@ -455,7 +437,7 @@ Engine.RegisterGlobal("FoundationMirage", FoundationMirage);
 
 Foundation.prototype.Mirage = function()
 {
-	let mirage = new FoundationMirage();
+	const mirage = new FoundationMirage();
 	mirage.Init(this);
 	return mirage;
 };

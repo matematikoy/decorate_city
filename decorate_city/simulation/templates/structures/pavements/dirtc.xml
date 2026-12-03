@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Dirtc</GenericName>
+    <Icon>pavements/dirtc.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/dirtc.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra Hard</GenericName>
+    <Icon>pavements/dirt_hard.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/dirt_hard.xml</Actor>
+  </VisualActor>
+</Entity>

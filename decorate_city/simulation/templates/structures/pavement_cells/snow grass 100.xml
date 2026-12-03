@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Neve Grama 100</GenericName>
+    <Icon>pavements/snow grass 100.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/snow grass 100.xml</Actor>
+  </VisualActor>
+</Entity>

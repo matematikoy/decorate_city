@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: decorate_city\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Choose pavement"
+msgstr "Escolher pavimento"
+
+msgid "All textures"
+msgstr "Todas as texturas"
+
+msgid "Floors and paths"
+msgstr "Pisos e caminhos"
+
+msgid "Stone"
+msgstr "Pedra"
+
+msgid "Earth"
+msgstr "Terra"
+
+msgid "Grass"
+msgstr "Grama"
+
+msgid "Sand"
+msgstr "Areia"
+
+msgid "Snow and ice"
+msgstr "Neve e gelo"
+
+msgid "Water and shore"
+msgstr "Água e margens"
+
+msgid "Other"
+msgstr "Outros"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "No textures match your search."
+msgstr "Nenhuma textura corresponde à busca."
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Próxima"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "%(count)s textures"
+msgstr "%(count)s texturas"
+
+msgid "Choose a texture, then click and drag to pave. Use the building rotation hotkeys to turn the area."
+msgstr "Escolha a textura e clique e arraste para pavimentar. Use os atalhos de rotação para girar a área."
+
+msgid "Brush: drag to paint with soft, irregular edges."
+msgstr "Pincel: arraste para pintar com bordas suaves e irregulares."
+
+msgid "Modular floor: drag a rectangle. Only exposed edges are softened."
+msgstr "Piso modular: arraste um retângulo. Só o contorno externo fica suavizado."
+
+msgid "Floors form a rectangle. Natural surfaces follow your brush stroke. Use the building rotation hotkeys to turn."
+msgstr "Pisos formam um retângulo. Superfícies naturais seguem o pincel. Use os atalhos de rotação para girar."
+
+#, javascript-format
+msgid "%(count)s brush mark — %(stone)s stone"
+msgid_plural "%(count)s brush marks — %(stone)s stone"
+msgstr[0] "%(count)s marca de pincel — %(stone)s de pedra"
+msgstr[1] "%(count)s marcas de pincel — %(stone)s de pedra"
+msgstr[2] "%(count)s marcas de pincel — %(stone)s de pedra"

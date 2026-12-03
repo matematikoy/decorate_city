@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Pavimento Pedras 02</GenericName>
+    <Icon>pavements/alpine_paving_stones_02.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/alpine_paving_stones_02.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

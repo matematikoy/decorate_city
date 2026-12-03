@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Vermelho</GenericName>
+    <Icon>pavements/red.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/red.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

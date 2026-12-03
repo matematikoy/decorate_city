@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Riparian Bank</GenericName>
+    <Icon>pavements/savanna_riparian_bank.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/savanna_riparian_bank.xml</Actor>
+  </VisualActor>
+</Entity>

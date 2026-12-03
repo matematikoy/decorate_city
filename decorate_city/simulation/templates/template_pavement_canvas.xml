@@ -1,0 +1,10 @@
+<Entity>
+  <BuildRestrictions><PlacementType>land</PlacementType><Territory>own ally</Territory><Category>Structure</Category></BuildRestrictions>
+  <Footprint><Square width="3.25" depth="3.25"/><Height>0.1</Height></Footprint>
+  <Identity><Civ>gaia</Civ><GenericName>Painted ground</GenericName><Classes datatype="tokens">Decorative</Classes><Undeletable>true</Undeletable></Identity>
+  <Obstruction><Static width="2.0" depth="2.0"/><Active>false</Active><BlockMovement>false</BlockMovement><BlockPathfinding>false</BlockPathfinding><BlockFoundation>false</BlockFoundation><BlockConstruction>false</BlockConstruction><DisableBlockMovement>false</DisableBlockMovement><DisableBlockPathfinding>false</DisableBlockPathfinding><DeleteUponConstruction>false</DeleteUponConstruction></Obstruction>
+  <Ownership/>
+  <Position><Altitude>0</Altitude><Anchor>upright</Anchor><Floating>false</Floating><FloatDepth>0</FloatDepth><TurnRate>6</TurnRate></Position>
+  <Visibility><RetainInFog>true</RetainInFog><AlwaysVisible>false</AlwaysVisible><Corpse>false</Corpse><Preview>false</Preview></Visibility>
+  <VisualActor><Actor>props/structures/decals/paviment_decal.xml</Actor><SilhouetteDisplay>false</SilhouetteDisplay><SilhouetteOccluder>false</SilhouetteOccluder><VisibleInAtlasOnly>false</VisibleInAtlasOnly><ShadowsCast>false</ShadowsCast></VisualActor>
+</Entity>

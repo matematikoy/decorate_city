@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Grama Mediterranean Seco 1024test</GenericName>
+    <Icon>pavements/grass_mediterranean_dry_1024test.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/grass_mediterranean_dry_1024test.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Praia C</GenericName>
+    <Icon>pavements/beach_c.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/beach_c.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Areia Dunes 50</GenericName>
+    <Icon>pavements/desert_sand_dunes_50.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/desert_sand_dunes_50.xml</Actor>
+  </VisualActor>
+</Entity>

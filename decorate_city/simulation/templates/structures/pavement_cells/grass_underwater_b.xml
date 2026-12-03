@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama Underwater B</GenericName>
+    <Icon>pavements/grass_underwater_b.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/grass_underwater_b.xml</Actor>
+  </VisualActor>
+</Entity>

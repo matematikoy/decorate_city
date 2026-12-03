@@ -4,8 +4,11 @@
     <GenericName>Structure</GenericName>
     <VisibleClasses datatype="tokens">Decorative</VisibleClasses>
     <Classes datatype="tokens">Decorative</Classes>
-
   </Identity>
+
+    <BuildRestrictions>
+    <Territory>own ally</Territory>
+  </BuildRestrictions>
 
 
   

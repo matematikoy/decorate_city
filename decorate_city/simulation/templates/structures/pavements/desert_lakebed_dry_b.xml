@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Lakebed Seco B</GenericName>
+    <Icon>pavements/desert_lakebed_dry_b.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_lakebed_dry_b.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

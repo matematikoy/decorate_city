@@ -4,9 +4,9 @@
   <Cost>
     <BuildTime>120</BuildTime>
     <Resources>
-      <wood>600</wood>
-      <stone>1000</stone>
-      <metal>1500</metal>
+      <wood>500</wood>
+      <stone>1500</stone>
+      <metal>800</metal>
       <food>0</food>
     </Resources>
   </Cost>
@@ -19,6 +19,10 @@
     <Tooltip>The Statue of Aphrodite, Goddess of Fertility, emanates fertility throughout the land.</Tooltip>
   </Identity>
   
+  <BuildRestrictions>
+    <Territory>own ally</Territory>
+  </BuildRestrictions>
+
   <Resistance>
     <Entity>
       <Damage>

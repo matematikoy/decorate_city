@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Cultivo Vermelho</GenericName>
+    <Icon>pavements/savanna_farmland_red.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/savanna_farmland_red.xml</Actor>
+  </VisualActor>
+</Entity>

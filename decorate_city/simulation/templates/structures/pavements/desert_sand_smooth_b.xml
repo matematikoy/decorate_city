@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Areia Smooth B</GenericName>
+    <Icon>pavements/desert_sand_smooth_b.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_sand_smooth_b.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

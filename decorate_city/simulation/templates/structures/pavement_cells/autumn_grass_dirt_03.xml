@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Autumn Grama Terra 03</GenericName>
+    <Icon>pavements/autumn_grass_dirt_03.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/autumn_grass_dirt_03.xml</Actor>
+  </VisualActor>
+</Entity>

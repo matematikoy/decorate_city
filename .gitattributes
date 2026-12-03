@@ -1,0 +1,16 @@
+* text=auto
+*.xml text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.json text eol=lf
+*.po text eol=lf
+*.md text eol=lf
+*.fs text eol=lf
+*.vs text eol=lf
+*.h text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.dds binary
+*.spv binary
+*.zip binary

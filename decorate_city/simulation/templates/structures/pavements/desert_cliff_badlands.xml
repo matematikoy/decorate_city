@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Rocha Badlands</GenericName>
+    <Icon>pavements/desert_cliff_badlands.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_cliff_badlands.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

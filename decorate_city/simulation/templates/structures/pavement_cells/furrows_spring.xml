@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Furrows Spring</GenericName>
+    <Icon>pavements/furrows_spring.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/furrows_spring.xml</Actor>
+  </VisualActor>
+</Entity>

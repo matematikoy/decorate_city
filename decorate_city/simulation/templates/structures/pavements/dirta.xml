@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Dirta</GenericName>
+    <Icon>pavements/dirta.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/dirta.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sprites>
+  <sprite name="paveSelectedFrame">
+    <image backcolor="120 235 104 255" size="0 0 100% 3" />
+    <image backcolor="120 235 104 255" size="0 100%-3 100% 100%" />
+    <image backcolor="120 235 104 255" size="0 0 3 100%" />
+    <image backcolor="120 235 104 255" size="100%-3 0 100% 100%" />
+  </sprite>
+</sprites>

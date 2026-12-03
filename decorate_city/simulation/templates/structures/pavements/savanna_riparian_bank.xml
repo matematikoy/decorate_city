@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Riparian Bank</GenericName>
+    <Icon>pavements/savanna_riparian_bank.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/savanna_riparian_bank.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

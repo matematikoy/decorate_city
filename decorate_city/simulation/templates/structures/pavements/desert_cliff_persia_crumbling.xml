@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Rocha Persia Crumbling</GenericName>
+    <Icon>pavements/desert_cliff_persia_crumbling.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_cliff_persia_crumbling.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

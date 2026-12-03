@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Medit Sea Coral Deep</GenericName>
+    <Icon>pavements/medit_sea_coral_deep.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/medit_sea_coral_deep.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Medit Terra E</GenericName>
+    <Icon>pavements/medit_dirt_e.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/medit_dirt_e.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

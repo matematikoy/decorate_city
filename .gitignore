@@ -1,0 +1,11 @@
+# Local asset archive; its individual textures are versioned instead.
+/decorate_city/terrain_textures.zip
+
+# Editor, system and generated files.
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.log
+Thumbs.db
+.DS_Store

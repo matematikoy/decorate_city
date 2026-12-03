@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama Campo Seco</GenericName>
+    <Icon>pavements/grass_field_dry.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/grass_field_dry.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra Rachado B</GenericName>
+    <Icon>pavements/dirt_cracked_b.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/dirt_cracked_b.xml</Actor>
+  </VisualActor>
+</Entity>

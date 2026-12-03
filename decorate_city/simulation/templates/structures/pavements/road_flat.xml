@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Estrada Flat</GenericName>
+    <Icon>pavements/road_flat.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/road_flat.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

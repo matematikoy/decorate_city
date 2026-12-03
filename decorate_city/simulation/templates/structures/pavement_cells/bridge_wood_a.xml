@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Bridge Wood A</GenericName>
+    <Icon>pavements/bridge_wood_a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/bridge_wood_a.xml</Actor>
+  </VisualActor>
+</Entity>

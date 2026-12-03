@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Riparian Úmido</GenericName>
+    <Icon>pavements/savanna_riparian_wet.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/savanna_riparian_wet.xml</Actor>
+  </VisualActor>
+</Entity>

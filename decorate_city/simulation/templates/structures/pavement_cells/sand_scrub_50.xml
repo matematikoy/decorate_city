@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Areia Scrub 50</GenericName>
+    <Icon>pavements/sand_scrub_50.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/sand_scrub_50.xml</Actor>
+  </VisualActor>
+</Entity>

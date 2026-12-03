@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Medit Rio Pedras Seco</GenericName>
+    <Icon>pavements/medit_river_rocks_dry.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/medit_river_rocks_dry.xml</Actor>
+  </VisualActor>
+</Entity>

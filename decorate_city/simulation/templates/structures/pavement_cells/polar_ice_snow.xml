@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Gelo Neve</GenericName>
+    <Icon>pavements/polar_ice_snow.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/polar_ice_snow.xml</Actor>
+  </VisualActor>
+</Entity>

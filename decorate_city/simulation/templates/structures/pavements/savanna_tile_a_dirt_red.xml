@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Tile A Terra Vermelho</GenericName>
+    <Icon>pavements/savanna_tile_a_dirt_red.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/savanna_tile_a_dirt_red.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

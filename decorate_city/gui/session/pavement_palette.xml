@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects>
+  <script file="simulation/helpers/PavementBrush.js" />
+  <object name="paveRoot" size="0 0 100% 100%">
+    <object name="paveWindow" type="image" sprite="color:24 32 29 246" size="0 0 960 262" hidden="true">
+      <object name="paveTitlebar" type="image" size="0 0 100% 30" sprite="color:49 68 54 255" tooltip="Arraste esta barra para mover a janela." />
+      <object name="paveTitle" type="text" size="12 0 100%-78 30" font="sans-bold-14" textcolor="242 242 225" text_valign="center" ghost="true" />
+      <object name="paveMinimize" type="button" size="100%-64 3 100%-35 27" style="ModernButtonRed" tooltip="Minimizar ou restaurar. A ferramenta continua ativa.">
+        <translatableAttribute id="caption">−</translatableAttribute>
+      </object>
+      <object name="paveClose" type="button" size="100%-31 3 100%-4 27" style="ModernButtonRed" tooltip="Fechar e voltar aos comandos normais do jogo.">
+        <translatableAttribute id="caption">×</translatableAttribute>
+      </object>
+      <object name="paveBody" type="empty" size="0 30 100% 262">
+        <object name="pavePaint" type="button" size="12 10 92 40" style="ModernButtonRed">
+          <translatableAttribute id="caption">Pintar</translatableAttribute>
+        </object>
+        <object name="paveErase" type="button" size="99 10 181 40" style="ModernButtonRed">
+          <translatableAttribute id="caption">Borracha</translatableAttribute>
+        </object>
+        <object name="paveSelect" type="button" size="188 10 278 40" style="ModernButtonRed">
+          <translatableAttribute id="caption">Selecionar</translatableAttribute>
+        </object>
+        <object name="paveround[0]" type="button" size="17 47 62 81" style="ModernButtonRed">
+          <object name="paveroundIcon[0]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="paveroundSelected[0]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveround[1]" type="button" size="69 47 114 81" style="ModernButtonRed">
+          <object name="paveroundIcon[1]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="paveroundSelected[1]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveround[2]" type="button" size="121 47 166 81" style="ModernButtonRed">
+          <object name="paveroundIcon[2]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="paveroundSelected[2]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveround[3]" type="button" size="173 47 218 81" style="ModernButtonRed">
+          <object name="paveroundIcon[3]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="paveroundSelected[3]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveround[4]" type="button" size="225 47 270 81" style="ModernButtonRed">
+          <object name="paveroundIcon[4]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="paveroundSelected[4]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="pavesquare[0]" type="button" size="17 85 62 119" style="ModernButtonRed">
+          <object name="pavesquareIcon[0]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="pavesquareSelected[0]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="pavesquare[1]" type="button" size="69 85 114 119" style="ModernButtonRed">
+          <object name="pavesquareIcon[1]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="pavesquareSelected[1]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="pavesquare[2]" type="button" size="121 85 166 119" style="ModernButtonRed">
+          <object name="pavesquareIcon[2]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="pavesquareSelected[2]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="pavesquare[3]" type="button" size="173 85 218 119" style="ModernButtonRed">
+          <object name="pavesquareIcon[3]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="pavesquareSelected[3]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="pavesquare[4]" type="button" size="225 85 270 119" style="ModernButtonRed">
+          <object name="pavesquareIcon[4]" type="image" size="6 1 38 33" ghost="true" />
+          <object name="pavesquareSelected[4]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveSoftnessLabel" type="text" size="13 132 94 155" font="sans-13" textcolor="white" text_valign="center" ghost="true">
+          <translatableAttribute id="caption">Bordas</translatableAttribute>
+        </object>
+        <object name="paveSoftness" type="slider" size="72 132 229 155" style="ModernSlider" tooltip="Suavidade do contorno da textura. Zero deixa as bordas firmes; 100% aumenta o blur. Ao pintar, a suavidade é compartilhada entre as áreas da mesma textura e direção." />
+        <object name="paveSoftnessValue" type="text" size="232 132 280 155" font="sans-12" textcolor="white" text_align="center" text_valign="center" ghost="true" />
+        <object name="paveUndo" type="button" size="12 165 137 195" style="ModernButtonRed" tooltip="Desfaz o último traço, apagamento ou exclusão. Mantém até 10 operações.">
+          <translatableAttribute id="caption">Desfazer</translatableAttribute>
+        </object>
+        <object name="paveDelete" type="button" size="146 165 278 195" style="ModernButtonRed" enabled="false">
+          <translatableAttribute id="caption">Apagar seleção</translatableAttribute>
+        </object>
+        <object name="paveDivider" type="image" size="287 10 288 194" sprite="color:110 130 110 110" ghost="true" />
+        <object name="paveCategory" type="dropdown" size="299 9 502 37" style="ModernDropDown" />
+        <object name="paveSearch" type="input" size="512 9 948 37" style="ModernInput" tooltip="Buscar pelo nome ou grupo da textura." />
+        <object name="paveTexture[0]" type="button" size="299 46 365 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[0]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[0]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[1]" type="button" size="371 46 437 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[1]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[1]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[2]" type="button" size="443 46 509 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[2]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[2]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[3]" type="button" size="515 46 581 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[3]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[3]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[4]" type="button" size="587 46 653 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[4]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[4]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[5]" type="button" size="659 46 725 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[5]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[5]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[6]" type="button" size="731 46 797 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[6]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[6]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[7]" type="button" size="803 46 869 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[7]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[7]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[8]" type="button" size="875 46 941 112" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[8]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[8]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[9]" type="button" size="299 117 365 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[9]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[9]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[10]" type="button" size="371 117 437 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[10]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[10]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[11]" type="button" size="443 117 509 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[11]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[11]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[12]" type="button" size="515 117 581 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[12]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[12]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[13]" type="button" size="587 117 653 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[13]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[13]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[14]" type="button" size="659 117 725 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[14]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[14]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[15]" type="button" size="731 117 797 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[15]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[15]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[16]" type="button" size="803 117 869 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[16]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[16]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveTexture[17]" type="button" size="875 117 941 183" style="ModernButtonRed" tooltip_style="tooltipInstant">
+          <object name="paveTextureImage[17]" type="image" size="3 3 63 63" ghost="true" />
+          <object name="paveTextureSelected[17]" type="image" size="0 0 100% 100%" sprite="paveSelectedFrame" ghost="true" hidden="true" />
+        </object>
+        <object name="paveEmpty" type="text" size="302 65 946 150" font="sans-14" textcolor="white" text_align="center" ghost="true" hidden="true">
+          <translatableAttribute id="caption">Nenhuma textura encontrada.</translatableAttribute>
+        </object>
+        <object name="paveCount" type="text" size="300 192 605 216" font="sans-12" textcolor="210 220 205" text_valign="center" ghost="true" />
+        <object name="pavePrevious" type="button" size="730 189 792 215" style="ModernButtonRed">
+          <translatableAttribute id="caption">‹</translatableAttribute>
+        </object>
+        <object name="pavePage" type="text" size="798 189 880 215" font="sans-12" textcolor="white" text_align="center" text_valign="center" ghost="true" />
+        <object name="paveNext" type="button" size="886 189 948 215" style="ModernButtonRed">
+          <translatableAttribute id="caption">›</translatableAttribute>
+        </object>
+        <object name="paveStatus" type="text" size="12 210 948 232" font="sans-12" textcolor="225 230 215" text_valign="center" ghost="true" />
+      </object>
+    </object>
+  </object>
+</objects>

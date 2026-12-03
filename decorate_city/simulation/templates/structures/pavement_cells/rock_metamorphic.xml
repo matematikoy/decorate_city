@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Pedra Metamorphic</GenericName>
+    <Icon>pavements/rock_metamorphic.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/rock_metamorphic.xml</Actor>
+  </VisualActor>
+</Entity>

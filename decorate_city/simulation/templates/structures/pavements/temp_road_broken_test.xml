@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Temp Estrada Broken Test</GenericName>
+    <Icon>pavements/temp_road_broken_test.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/temp_road_broken_test.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

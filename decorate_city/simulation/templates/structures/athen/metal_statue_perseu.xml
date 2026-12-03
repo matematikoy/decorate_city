@@ -6,7 +6,7 @@
     <Resources>
       <wood>500</wood>
       <stone>1500</stone>
-      <metal>950</metal>
+      <metal>800</metal>
       <food>0</food>
     </Resources>
   </Cost>
@@ -23,6 +23,11 @@
     <Icon>structures/perseu.png</Icon>
     <Tooltip>The Statue of Perseus, the Vanquisher of the Gorgon, exudes a petrifying terror that drains the speed and ferocity of his enemies.</Tooltip>
   </Identity>
+
+  <BuildRestrictions>
+    <Territory>own ally</Territory>
+  </BuildRestrictions>
+
   
   <Resistance>
     <Entity>

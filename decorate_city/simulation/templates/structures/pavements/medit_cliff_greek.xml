@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Medit Rocha Greek</GenericName>
+    <Icon>pavements/medit_cliff_greek.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/medit_cliff_greek.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

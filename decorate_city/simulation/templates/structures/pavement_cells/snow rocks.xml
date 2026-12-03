@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Neve Pedras</GenericName>
+    <Icon>pavements/snow rocks.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/snow rocks.xml</Actor>
+  </VisualActor>
+</Entity>

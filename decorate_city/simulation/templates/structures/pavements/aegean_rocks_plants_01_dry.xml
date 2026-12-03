@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Aegean Pedras Plants 01 Seco</GenericName>
+    <Icon>pavements/aegean_rocks_plants_01_dry.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/aegean_rocks_plants_01_dry.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

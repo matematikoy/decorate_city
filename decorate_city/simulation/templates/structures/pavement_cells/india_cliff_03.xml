@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Rocha 03</GenericName>
+    <Icon>pavements/india_cliff_03.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/india_cliff_03.xml</Actor>
+  </VisualActor>
+</Entity>

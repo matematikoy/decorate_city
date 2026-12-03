@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Areia 01 Dunes</GenericName>
+    <Icon>pavements/sahara_sand_01_dunes.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/sahara_sand_01_dunes.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

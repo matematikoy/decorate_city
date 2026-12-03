@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<actor version="1">
+  <group>
+    <variant name="Base" frequency="1">
+      <decal angle="0" width="3.25" depth="3.25" offsetx="0" offsetz="0" />
+      <textures>
+        <texture name="canvasTex" file="pavement_terrain/types/persia/mountain_01.png" />
+        <texture name="normTex" file="pavement_terrain/types/temperate/cliff_01_norm.png" />
+        <texture name="specTex" file="pavement_terrain/types/temperate/cliff_01_spec.png" />
+      </textures>
+    </variant>
+  </group>
+  <material>pavement_canvas.xml</material>
+</actor>

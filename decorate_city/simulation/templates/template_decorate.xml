@@ -3,7 +3,7 @@
   <AIProxy/>
   <BuildRestrictions>
     <PlacementType>land</PlacementType>
-    <Territory>own ally neutral enemy</Territory>
+    <Territory>own ally</Territory>
     <Category>Decorative</Category>
   </BuildRestrictions>
   <Capturable>
@@ -24,6 +24,7 @@
   <Decay>
     <Active>false</Active>
     <SinkingAnim>false</SinkingAnim>
+    <SinkProb>1.0</SinkProb>
     <DelayTime>0.0</DelayTime>
     <SinkRate>3.0</SinkRate>
     <SinkAccel>9.8</SinkAccel>
@@ -46,6 +47,7 @@
     <GenericName>Structure</GenericName>
     <Classes datatype="tokens">Decorative</Classes>
     <Undeletable>false</Undeletable>
+
   </Identity>
   <Loot>
     <food>0</food>
@@ -55,7 +57,6 @@
     <xp>0</xp>
   </Loot>
   <Looter/>
-
   <Obstruction>
     <Static width="2.0" depth="2.0"/>
     <Active>false</Active>
@@ -78,7 +79,7 @@
   </Position>
   <RallyPoint/>
   <RallyPointRenderer>
-    <MarkerTemplate>special/rallypoint</MarkerTemplate>
+    <MarkerTemplate>special/rallypoints/{civ}</MarkerTemplate>
     <LineTexture>art/textures/misc/rallypoint_line.png</LineTexture>
     <LineTextureMask>art/textures/misc/rallypoint_line_mask.png</LineTextureMask>
     <LineThickness>0.25</LineThickness>
@@ -120,7 +121,6 @@
       </Damage>
     </Foundation>
   </Resistance>
-  <Selectable merge=""/>
   <Selectable>
     <Overlay>
       <Outline>
@@ -142,7 +142,7 @@
       <focus_fire>attack/weapon/bow_launch_building.xml</focus_fire>
     </SoundGroups>
   </Sound>
-  
+
   <StatusBars>
     <BarWidth>0.0</BarWidth>
     <BarHeight>0.0</BarHeight>
@@ -158,8 +158,8 @@
   </StatusBars>
   <StatusEffectsReceiver/>
   <TerritoryDecay>
-    <DecayRate>20</DecayRate>
-    <Territory>neutral enemy</Territory>
+    <DecayRate>5</DecayRate>
+    <Territory> neutral enemy</Territory>
   </TerritoryDecay>
   <Visibility>
     <RetainInFog>true</RetainInFog>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Pavimento Rome</GenericName>
+    <Icon>pavements/italy_paving_rome.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/italy_paving_rome.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
+</Entity>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Grama Musgo</GenericName>
+    <Icon>pavements/grass_moss.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/grass_moss.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

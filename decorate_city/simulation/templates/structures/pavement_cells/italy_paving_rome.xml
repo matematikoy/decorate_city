@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Pavimento Rome</GenericName>
+    <Icon>pavements/italy_paving_rome.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/italy_paving_rome.xml</Actor>
+  </VisualActor>
+</Entity>

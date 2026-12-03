@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<actor version="1">
+  <group>
+    <variant name="Base" frequency="1">
+      <decal angle="0" width="6.55" depth="6.55" offsetx="0" offsetz="0" />
+      <textures>
+        <texture name="baseTex" file="pavement_terrain/types/steppe_dirt_rocks_a.dds" />
+        <texture name="normTex" file="pavement_terrain/types/default_norm.png" />
+        <texture name="specTex" file="pavement_terrain/types/blackness.dds" />
+      </textures>
+    </variant>
+  </group>
+  <material>pavement_modular.xml</material>
+  <group>
+    <variant name="edges15" frequency="1">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges15.png" />
+      </textures>
+    </variant>
+    <variant name="edges0" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges0.png" />
+      </textures>
+    </variant>
+    <variant name="edges1" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges1.png" />
+      </textures>
+    </variant>
+    <variant name="edges2" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges2.png" />
+      </textures>
+    </variant>
+    <variant name="edges3" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges3.png" />
+      </textures>
+    </variant>
+    <variant name="edges4" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges4.png" />
+      </textures>
+    </variant>
+    <variant name="edges5" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges5.png" />
+      </textures>
+    </variant>
+    <variant name="edges6" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges6.png" />
+      </textures>
+    </variant>
+    <variant name="edges7" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges7.png" />
+      </textures>
+    </variant>
+    <variant name="edges8" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges8.png" />
+      </textures>
+    </variant>
+    <variant name="edges9" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges9.png" />
+      </textures>
+    </variant>
+    <variant name="edges10" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges10.png" />
+      </textures>
+    </variant>
+    <variant name="edges11" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges11.png" />
+      </textures>
+    </variant>
+    <variant name="edges12" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges12.png" />
+      </textures>
+    </variant>
+    <variant name="edges13" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges13.png" />
+      </textures>
+    </variant>
+    <variant name="edges14" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/edges14.png" />
+      </textures>
+    </variant>
+    <variant name="paint0" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/paint0.png" />
+      </textures>
+    </variant>
+    <variant name="paint1" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/paint1.png" />
+      </textures>
+    </variant>
+    <variant name="paint2" frequency="0">
+      <textures>
+        <texture name="blendTex" file="pavement_masks/paint2.png" />
+      </textures>
+    </variant>
+  </group>
+</actor>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>New Alpine Grama Mossy</GenericName>
+    <Icon>pavements/new_alpine_grass_mossy.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/new_alpine_grass_mossy.xml</Actor>
+  </VisualActor>
+</Entity>

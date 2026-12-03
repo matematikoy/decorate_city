@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama Mediterranean Seco 1024test</GenericName>
+    <Icon>pavements/grass_mediterranean_dry_1024test.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/grass_mediterranean_dry_1024test.xml</Actor>
+  </VisualActor>
+</Entity>

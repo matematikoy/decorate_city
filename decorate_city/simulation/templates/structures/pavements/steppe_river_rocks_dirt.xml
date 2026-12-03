@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Rio Pedras Terra</GenericName>
+    <Icon>pavements/steppe_river_rocks_dirt.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/steppe_river_rocks_dirt.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

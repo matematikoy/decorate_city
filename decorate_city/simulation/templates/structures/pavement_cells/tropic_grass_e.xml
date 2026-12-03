@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Grama E</GenericName>
+    <Icon>pavements/tropic_grass_e.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/tropic_grass_e.xml</Actor>
+  </VisualActor>
+</Entity>

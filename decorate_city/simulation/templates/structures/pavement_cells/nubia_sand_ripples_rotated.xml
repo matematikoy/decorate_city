@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Areia Ripples Rotated</GenericName>
+    <Icon>pavements/nubia_sand_ripples_rotated.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/nubia_sand_ripples_rotated.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra Praia</GenericName>
+    <Icon>pavements/dirt_beach.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/dirt_beach.xml</Actor>
+  </VisualActor>
+</Entity>

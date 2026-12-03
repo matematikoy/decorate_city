@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Lavatest06</GenericName>
+    <Icon>pavements/LavaTest06.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/LavaTest06.xml</Actor>
+  </VisualActor>
+</Entity>

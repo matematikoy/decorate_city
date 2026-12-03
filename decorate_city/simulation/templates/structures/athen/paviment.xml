@@ -2,9 +2,12 @@
 <Entity parent="template_paviment">
   <Identity>
     <Civ>athen</Civ>
-    <SpecificName>Paviment</SpecificName>
     <Icon>structures/paviment.png</Icon>
   </Identity>
+  <BuildRestrictions>
+    <Territory>own ally</Territory>
+  </BuildRestrictions>
+
   <VisualActor>
     <Actor>props/structures/decals/paviment_decal.xml</Actor>
   </VisualActor>

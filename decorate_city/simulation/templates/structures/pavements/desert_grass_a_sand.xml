@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Grama A Areia</GenericName>
+    <Icon>pavements/desert_grass_a_sand.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_grass_a_sand.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

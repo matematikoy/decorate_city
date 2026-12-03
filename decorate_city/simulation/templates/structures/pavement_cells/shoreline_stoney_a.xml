@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Margem Stoney A</GenericName>
+    <Icon>pavements/shoreline_stoney_a.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/shoreline_stoney_a.xml</Actor>
+  </VisualActor>
+</Entity>

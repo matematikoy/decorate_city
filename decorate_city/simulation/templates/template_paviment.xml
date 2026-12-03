@@ -4,7 +4,7 @@
     <BuildTime>0</BuildTime>
     <Resources>
       <wood>0</wood>
-      <stone>10</stone>
+      <stone>5</stone>
       <metal>0</metal>
       <food>0</food>
     </Resources>
@@ -13,18 +13,25 @@
     <Square width="9.0" depth="9.0"/>
     <Height>2.0</Height>
   </Footprint>
+  <Pavement>
+    <Mode>floor</Mode>
+  </Pavement>
   <Health>
     <Max>250</Max>
     <SpawnEntityOnDeath>decay|rubble/rubble_paviment</SpawnEntityOnDeath>
   </Health>
   <Identity>
-    <GenericName>Pavimento</GenericName>
+    <GenericName>Pavement</GenericName>
     <SelectionGroupName>template_structure_resource_field</SelectionGroupName>
     <VisibleClasses datatype="tokens">Decorative</VisibleClasses>
     <Classes datatype="tokens">Decorative</Classes>
-    <Tooltip>Decorative pavement tile.</Tooltip>
+    <Tooltip>Open the ground painting palette. Choose a texture, brush shape, preset size and edge softness. Villagers only.</Tooltip>
     <Icon>structures/paviment.png</Icon>
   </Identity>
+
+  <BuildRestrictions>
+    <Territory>own ally</Territory>
+  </BuildRestrictions>
 
   <Resistance>
     <Entity>

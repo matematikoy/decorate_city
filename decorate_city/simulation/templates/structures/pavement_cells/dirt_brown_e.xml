@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Terra Marrom E</GenericName>
+    <Icon>pavements/dirt_brown_e.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/dirt_brown_e.xml</Actor>
+  </VisualActor>
+</Entity>

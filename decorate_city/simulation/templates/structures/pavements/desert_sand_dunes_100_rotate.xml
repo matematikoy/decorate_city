@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Areia Dunes 100 Rotate</GenericName>
+    <Icon>pavements/desert_sand_dunes_100_rotate.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/desert_sand_dunes_100_rotate.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

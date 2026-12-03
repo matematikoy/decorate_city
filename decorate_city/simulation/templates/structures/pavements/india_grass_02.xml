@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Grama 02</GenericName>
+    <Icon>pavements/india_grass_02.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/india_grass_02.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

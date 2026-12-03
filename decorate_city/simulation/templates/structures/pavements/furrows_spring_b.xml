@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Furrows Spring B</GenericName>
+    <Icon>pavements/furrows_spring_b.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/furrows_spring_b.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

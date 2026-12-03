@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Medit Shrubs Golden</GenericName>
+    <Icon>pavements/medit_shrubs_golden.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/medit_shrubs_golden.xml</Actor>
+  </VisualActor>
+</Entity>

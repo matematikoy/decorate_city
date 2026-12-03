@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Pebbles Rough</GenericName>
+    <Icon>pavements/desert_pebbles_rough.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/desert_pebbles_rough.xml</Actor>
+  </VisualActor>
+</Entity>

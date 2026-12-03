@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Terra Marrom E</GenericName>
+    <Icon>pavements/dirt_brown_e.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/dirt_brown_e.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

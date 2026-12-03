@@ -42,7 +42,7 @@
   <Vision>
     <Range>80</Range>
   </Vision>
-  
+
   <VisualActor>
     <FoundationActor>props/structures/decals/paviment_dirt_small.xml</FoundationActor>
     <SelectionShape>

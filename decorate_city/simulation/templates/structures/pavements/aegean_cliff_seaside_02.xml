@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="structures/athen/paviment">
+  <Identity>
+    <GenericName>Aegean Rocha Seaside 02</GenericName>
+    <Icon>pavements/aegean_cliff_seaside_02.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavements/aegean_cliff_seaside_02.xml</Actor>
+  </VisualActor>
+  <Pavement>
+    <Mode>paint</Mode>
+  </Pavement>
+</Entity>

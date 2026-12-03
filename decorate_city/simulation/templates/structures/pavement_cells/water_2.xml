@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Entity parent="template_pavement_canvas">
+  <Identity>
+    <GenericName>Água 2</GenericName>
+    <Icon>pavements/water_2.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/pavement_cells/water_2.xml</Actor>
+  </VisualActor>
+</Entity>
